@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "14d047ad42047761",
+    "type": "split",
+    "children": [
+      {
+        "id": "c7ad6cd70a409cf1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1dfd1f34875b6f77",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/spec/spec-001-cross-platform-app-foundation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "spec-001-cross-platform-app-foundation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1ea2175004e9714a",
+    "type": "split",
+    "children": [
+      {
+        "id": "4564cf650194d252",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c8b46c1106e1c5b7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "407991ad4c3d03f3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "9c36c0fa1052beac",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "aa500fadde2e5ac1",
+    "type": "split",
+    "children": [
+      {
+        "id": "c69eca54733fae4f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1bab01403481ea20",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/spec/spec-001-cross-platform-app-foundation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "spec-001-cross-platform-app-foundation 의 백링크"
+            }
+          },
+          {
+            "id": "cedb44803fa585e5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/spec/spec-001-cross-platform-app-foundation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "spec-001-cross-platform-app-foundation 의 나가는 링크"
+            }
+          },
+          {
+            "id": "bff9fd092fd4463a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "2a5994286f24b3bf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "1ffbcab6cb3e92d4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/spec/spec-001-cross-platform-app-foundation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "spec-001-cross-platform-app-foundation 의 개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "1dfd1f34875b6f77",
+  "lastOpenFiles": [
+    "build/app/intermediates/cxx/debug/1rk1x5w1/logs/x86_64/generate_cxx_metadata_860_timing.txt",
+    "build/app/intermediates/cxx/debug/1rk1x5w1/logs/armeabi-v7a/generate_cxx_metadata_860_timing.txt",
+    "build/app/intermediates/cxx/debug/1rk1x5w1/logs/arm64-v8a/generate_cxx_metadata_860_timing.txt",
+    "build/app/intermediates/cxx/debug/1rk1x5w1/logs/x86_64/generate_cxx_metadata_467_timing.txt",
+    "build/app/intermediates/cxx/debug/1rk1x5w1/logs/armeabi-v7a/generate_cxx_metadata_467_timing.txt",
+    "build/app/intermediates/cxx/debug/1rk1x5w1/logs/arm64-v8a/generate_cxx_metadata_467_timing.txt",
+    "build/app/intermediates/assets/developmentDebug/mergeDevelopmentDebugAssets/flutter_assets/fonts/MaterialIcons-Regular.otf",
+    "build/app/intermediates/assets/developmentDebug/mergeDevelopmentDebugAssets/flutter_assets/fonts",
+    "build/app/intermediates/assets/developmentDebug/mergeDevelopmentDebugAssets/flutter_assets/AssetManifest.bin",
+    "build/app/intermediates/assets/developmentDebug/mergeDevelopmentDebugAssets/flutter_assets/shaders/stretch_effect.frag",
+    "build/app/intermediates/assets/developmentDebug/mergeDevelopmentDebugAssets/flutter_assets/shaders/ink_sparkle.frag",
+    "build/app/intermediates/packaged_res/developmentDebug/packageDevelopmentDebugResources/mipmap-xxxhdpi-v4/ic_launcher.png",
+    "build/app/intermediates/packaged_res/developmentDebug/packageDevelopmentDebugResources/mipmap-xxhdpi-v4/ic_launcher.png",
+    "build/app/intermediates/packaged_res/developmentDebug/packageDevelopmentDebugResources/mipmap-xhdpi-v4/ic_launcher.png",
+    "build/app/intermediates/packaged_res/developmentDebug/packageDevelopmentDebugResources/mipmap-mdpi-v4/ic_launcher.png",
+    "build/app/intermediates/packaged_res/developmentDebug/packageDevelopmentDebugResources/mipmap-hdpi-v4/ic_launcher.png",
+    "build/ios/iphonesimulator/Runner.app/AppIcon76x76@2x~ipad.png",
+    "build/ios/iphonesimulator/Runner.app/AppIcon60x60@2x.png",
+    "build/ios/Debug-development-iphonesimulator/Runner.app/AppIcon60x60@2x.png",
+    "build/ios/Debug-development-iphonesimulator/Runner.app/AppIcon76x76@2x~ipad.png",
+    "ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md",
+    "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png",
+    "docs/work/work-001-cross-platform-flutter-foundation.md",
+    "references/mediness-app/DEPLOY.md",
+    "docs/spec/spec-001-cross-platform-app-foundation.md",
+    "docs/architecture/arch-001-cross-platform-app-foundation.md"
+  ]
+}

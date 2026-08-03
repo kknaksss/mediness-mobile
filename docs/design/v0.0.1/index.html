@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>메디니스 모바일 앱 — 디자인 산출물</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FBFBFB;font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#000}
+a{text-decoration:none;color:inherit}
+.mono{font-family:'JetBrains Mono',monospace}
+.row{display:flex;align-items:center;gap:14px;padding:15px 18px;border-top:1px solid #F3F3F3;background:#fff}
+.row:hover{background:#F0F4FF}
+.n{flex-shrink:0;width:26px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#476CFF}
+.t{flex:1;min-width:0}
+.t b{display:block;font-size:15px;font-weight:600}
+.t span{display:block;margin-top:3px;font-size:12.5px;color:#9F9F9F}
+.ids{flex-shrink:0;display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;max-width:260px}
+.id{font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 6px;border-radius:4px}
+.id.off{color:#9F9F9F;background:#F3F3F3}
+</style>
+</head>
+<body>
+
+<div style="max-width:820px;margin:0 auto;padding:44px 0 70px">
+
+<div style="padding:0 18px">
+<div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.14em;color:#476CFF">
+<span style="display:block;width:18px;height:2px;border-radius:2px;background:#476CFF"></span>MEDINESS MOBILE · 디자인 산출물
+</div>
+<h1 style="margin:14px 0 0;font-size:32px;font-weight:700;letter-spacing:-.03em">AI 결재 · 태스크 앱</h1>
+<p style="margin:13px 0 0;font-size:14.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">AX 비서의 <strong>결재 게이트 → 태스크 수행</strong> 루프를 모바일로 옮긴 디자인 전체입니다. 각 파일은 화면을 나란히 놓은 캔버스이고, 화면마다 <span class="mono" style="font-size:12px;background:#DDE6FF;color:#476CFF;padding:1px 5px;border-radius:4px">2b</span> 같은 id 배지가 붙어 있습니다.</p>
+<div style="display:flex;gap:8px;margin-top:18px;flex-wrap:wrap">
+<span style="font-size:12.5px;font-weight:600;color:#476CFF;background:#F0F4FF;padding:5px 11px;border-radius:13px">Flutter</span>
+<span style="font-size:12.5px;font-weight:600;color:#3E3E3E;background:#F3F3F3;padding:5px 11px;border-radius:13px">Material 3 + 직접 컴포넌트 레이어</span>
+<span style="font-size:12.5px;font-weight:600;color:#3E3E3E;background:#F3F3F3;padding:5px 11px;border-radius:13px">SPEC-126 · SPEC-150</span>
+</div>
+</div>
+
+<div style="margin-top:30px;border:1px solid #E3E3E3;border-radius:12px;overflow:hidden;background:#fff">
+<a class="row" href="README.md" style="border-top:none;background:#F0F4FF">
+<span class="n">DOC</span>
+<span class="t"><b>README.md — 핸드오프 문서</b><span>토큰 · 화면별 상세 스펙 · 상태 · 컴포넌트 · 구현 순서. 이 대화에 없던 개발자도 이것만으로 구현 가능</span></span>
+<span class="ids"><span class="id">필독</span></span>
+</a>
+<a class="row" href="starter/tokens.dart">
+<span class="n">DART</span>
+<span class="t"><b>starter/tokens.dart</b><span>색·타이포·간격·radius를 Flutter 상수로 이식한 시작 파일</span></span>
+<span class="ids"><span class="id">복붙 가능</span></span>
+</a>
+</div>
+
+<div style="margin-top:26px;padding:0 18px 12px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase">화면 — 구현 순서</div>
+
+<div style="border:1px solid #E3E3E3;border-radius:12px;overflow:hidden;background:#fff">
+
+<a class="row" href="앱 셸 구조 옵션.dc.html" style="border-top:none">
+<span class="n">01</span>
+<span class="t"><b>앱 셸 — 하단바 + 드로어</b><span>5탭(홈·업무·문서함·알림·☰전체) + 메디니스 전체 드로어</span></span>
+<span class="ids"><span class="id">1a 채택</span><span class="id off">1b</span><span class="id off">1c</span></span>
+</a>
+
+<a class="row" href="홈과 생성 플로우.dc.html">
+<span class="n">02</span>
+<span class="t"><b>홈 · 알림</b><span>"내가 막고 있는 것" 우선 + 알림 목록·딥링크</span></span>
+<span class="ids"><span class="id">4a</span><span class="id">4c</span></span>
+</a>
+
+<a class="row" href="업무 탭 — 결재와 태스크.dc.html">
+<span class="n">03</span>
+<span class="t"><b>업무 탭 — 인박스 · 카드 상세 · 태스크</b><span>앱의 심장. 카드 상세는 풀스크린 + 하단 고정 액션바</span></span>
+<span class="ids"><span class="id">2a</span><span class="id">2b 채택</span><span class="id off">2c</span><span class="id">2d</span></span>
+</a>
+
+<a class="row" href="결재 액션 시트.dc.html">
+<span class="n">04</span>
+<span class="t"><b>결재 액션 — 거절 · 재조사 · 승인 직후</b><span>되돌릴 수 없는 쓰기의 사유 요구와 결과 확인</span></span>
+<span class="ids"><span class="id">3a</span><span class="id">3b</span><span class="id">3c</span><span class="id">3d</span></span>
+</a>
+
+<a class="row" href="남은 게이트와 태스크 상세.dc.html">
+<span class="n">05</span>
+<span class="t"><b>게이트 ②③ · 태스크 상세</b><span>회고 확정 · 후속 여부 · 진행 로그 타임라인</span></span>
+<span class="ids"><span class="id">5a</span><span class="id">5b</span><span class="id">5c</span></span>
+</a>
+
+<a class="row" href="문서함.dc.html">
+<span class="n">06</span>
+<span class="t"><b>문서함 — 도서관 · 부서문서함 · md 뷰어</b><span>읽기 전용. 웹 <span class="mono" style="font-size:11.5px">.md-a</span> prose 규칙 이식</span></span>
+<span class="ids"><span class="id">6a</span><span class="id">6b</span><span class="id">6c</span><span class="id">6d</span></span>
+</a>
+
+<a class="row" href="md 뷰어 — 표·코드·다이어그램.dc.html">
+<span class="n">07</span>
+<span class="t"><b>md 블록 — 표 · 코드 · mermaid</b><span>본문은 세로만, 넘치는 블록만 자기 안에서 가로 스크롤</span></span>
+<span class="ids"><span class="id">7a</span><span class="id">7b</span><span class="id">7c</span><span class="id">7d</span></span>
+</a>
+
+<a class="row" href="빈 상태 로딩 오류.dc.html">
+<span class="n">08</span>
+<span class="t"><b>빈 상태 · 로딩 · 결재 실패 · 오프라인</b><span>결재 0건은 목표이지 사고가 아님. 실패는 결과를 단정</span></span>
+<span class="ids"><span class="id">8a</span><span class="id">8b</span><span class="id">8c</span><span class="id">8d</span></span>
+</a>
+
+</div>
+
+<div style="margin-top:22px;background:#FEF3C7;border-radius:11px;padding:15px 18px">
+<div style="font-size:13px;font-weight:700">구현 대상이 아닌 것</div>
+<p style="margin:8px 0 0;font-size:12.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">아이콘은 모두 <strong>회색 사각형 플레이스홀더</strong>입니다 — 실제 아이콘은 웹 <span class="mono" style="font-size:11.5px">Icons.tsx</span>(lucide 계열)에서. 디바이스 프레임(둥근 테두리·상태바)은 문서용 장식입니다. <span class="mono" style="font-size:11.5px">1b</span> <span class="mono" style="font-size:11.5px">1c</span> <span class="mono" style="font-size:11.5px">2c</span> 는 미채택 안이며 검토 기록으로만 남겨뒀습니다.</p>
+</div>
+
+<div style="margin-top:12px;background:#FFEFEF;border-radius:11px;padding:15px 18px">
+<div style="font-size:13px;font-weight:700">구현 기준으로 삼지 말 것</div>
+<p style="margin:8px 0 0;font-size:12.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty"><span class="mono" style="font-size:11.5px">Decision App 구조설계.dc.html</span> 은 의사결정 원장(<span class="mono" style="font-size:11.5px">/decisions</span> 6세그먼트)을 축으로 잡았던 초기 탐색입니다. 실제 제품이 AX 결재 카드 루프라는 게 확인되어 방향을 바꿨습니다.</p>
+</div>
+
+</div>
+</body>
+</html>

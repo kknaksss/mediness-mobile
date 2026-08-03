@@ -3,6 +3,7 @@
 .vscode/
 
 # Dart / Flutter
+.fvm/
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
@@ -30,4 +31,6 @@ ios/Runner/GeneratedPluginRegistrant.*
 .env.*
 !.env.example
 *.p12
+*.p8
 *.mobileprovision
+*.provisionprofile

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><meta name="design_doc_mode" content="canvas"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style>body{margin:0;background:#F0EEE9;font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:#476CFF;text-decoration:none}a:hover{color:#3554CC}</style></helmet>
+
+<section id="t4" style="padding:44px 48px 40px">
+
+<div style="max-width:1060px;margin-bottom:32px">
+<div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.14em;color:#476CFF">
+<span style="display:block;width:18px;height:2px;border-radius:2px;background:#476CFF"></span>TURN 4 · 홈 · 알림
+</div>
+<h1 style="margin:14px 0 0;font-size:34px;font-weight:700;letter-spacing:-.03em;color:#000">앱을 열었을 때</h1>
+<p style="margin:14px 0 0;font-size:14.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">홈은 <strong>업무 탭의 요약이 아니라 판단 화면</strong>이어야 합니다 — "지금 나 때문에 멈춘 게 있나"에 3초 안에 답하는 것. 그래서 결재 대기를 맨 위에, 그중 가장 급한 한 건은 홈에서 바로 처리할 수 있게 뒀습니다.</p>
+<p style="margin:12px 0 0;font-size:13.5px;line-height:1.7;color:#6E6E6E;text-wrap:pretty">＋ 워크플로우 생성은 <strong style="color:#3E3E3E">보류</strong>했습니다(나중에 고도화). 새 워크플로우는 당분간 웹·시스템 트리거로 들어오고, 앱은 <strong style="color:#3E3E3E">받아서 처리하는 쪽</strong>에 집중합니다.</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:38px;align-items:flex-start">
+
+<div id="4a" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#4a" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#fff;background:#476CFF;padding:3px 8px;border-radius:5px">4a</a>
+<span style="font-size:14px;font-weight:700;color:#000">홈 — 나 때문에 멈춘 것 먼저</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">가장 급한 결재 1건은 <strong style="color:#3E3E3E">홈에서 바로 승인</strong>. 나머지는 건수로만.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:11px;padding:8px 18px 13px">
+<div style="flex:1;min-width:0">
+<div style="font-size:12px;color:#9F9F9F">8월 3일 월요일</div>
+<div style="margin-top:1px;font-size:19px;font-weight:700;color:#000;letter-spacing:-.02em">박지훈님, 좋은 아침이에요</div>
+</div>
+<span style="flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#F3F3F3;color:#3E3E3E;font-size:13.5px;font-weight:600">박</span>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;border-top:1px solid #F3F3F3;padding:15px 18px;display:flex;flex-direction:column;gap:20px;overflow:hidden">
+
+<div>
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">
+<span style="display:block;width:3px;height:13px;border-radius:2px;background:#F59E0B"></span>
+<span style="font-size:15px;font-weight:700;color:#000">내가 막고 있는 것</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;color:#fff;background:#FF4E51;padding:2px 7px;border-radius:9px">3</span>
+</div>
+
+<div style="border:1px solid #F59E0B;border-radius:13px;background:#fff;overflow:hidden">
+<div style="display:flex;gap:0">
+<span style="flex-shrink:0;width:4px;background:#FF4E51"></span>
+<div style="flex:1;min-width:0;padding:14px 15px">
+<div style="display:flex;align-items:center;gap:6px;margin-bottom:8px;flex-wrap:wrap">
+<span style="font-size:11.5px;font-weight:600;color:#FF4E51;background:#FFEFEF;padding:3px 8px;border-radius:11px">심각</span>
+<span style="font-size:11.5px;font-weight:600;color:#476CFF;background:#F0F4FF;padding:3px 8px;border-radius:11px">PAY</span>
+<span style="margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:11px;color:#FF4E51;font-weight:600">12분 대기</span>
+</div>
+<div style="font-size:16px;font-weight:700;color:#000;line-height:1.35">결제 승인 API 커넥션 풀 고갈</div>
+<div style="margin-top:6px;font-size:13.5px;line-height:1.55;color:#3E3E3E">AI 조사 완료 — 커넥션 반납 누락 추정. 풀 상한 상향 후 즉시 배포 권고.</div>
+<div style="display:flex;gap:7px;margin-top:13px">
+<span style="flex-shrink:0;display:grid;place-items:center;height:44px;padding:0 15px;border-radius:11px;background:#fff;border:1px solid #D6D6D6;color:#3E3E3E;font-size:13.5px;font-weight:600">자세히</span>
+<span style="flex:1;display:grid;place-items:center;height:44px;border-radius:11px;background:#476CFF;color:#fff;font-size:14.5px;font-weight:700">대응 시작 승인</span>
+</div>
+</div>
+</div>
+<div style="display:flex;align-items:center;gap:9px;padding:11px 15px;border-top:1px solid #F3F3F3;background:#FBFBFB">
+<span style="font-size:13px;color:#6E6E6E">회고 확정 · 후속 여부 확인</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:600;color:#6E6E6E;background:#E3E3E3;padding:2px 7px;border-radius:9px">2</span>
+<span style="margin-left:auto;font-size:13px;font-weight:600;color:#476CFF">인박스 →</span>
+</div>
+</div>
+</div>
+
+<div>
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">
+<span style="display:block;width:3px;height:13px;border-radius:2px;background:#476CFF"></span>
+<span style="font-size:15px;font-weight:700;color:#000">내 태스크</span>
+<span style="margin-left:auto;font-size:13px;font-weight:600;color:#476CFF">전체 5 →</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;align-items:center;gap:11px;border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<span style="display:block;width:3px;align-self:stretch;border-radius:2px;background:#FF4E51"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:600;color:#000;line-height:1.4">트랜잭션 스코프 리팩터링</div>
+<div style="margin-top:3px;font-size:12.5px;line-height:1.45;color:#FF4E51">⚠ 결제 도메인 오너 리뷰 대기 · 2일</div>
+</div>
+<span style="flex-shrink:0;display:grid;place-items:center;height:36px;padding:0 14px;border-radius:10px;background:#fff;border:1px solid #D6D6D6;color:#3E3E3E;font-size:13px;font-weight:600">재개</span>
+</div>
+<div style="display:flex;align-items:center;gap:11px;border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<span style="display:block;width:3px;align-self:stretch;border-radius:2px;background:#476CFF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:600;color:#000;line-height:1.4">커넥션 풀 상한 조정 배포</div>
+<div style="margin-top:3px;font-size:12.5px;color:#9F9F9F">진행 중 · 오늘까지</div>
+</div>
+<span style="flex-shrink:0;display:grid;place-items:center;height:36px;padding:0 14px;border-radius:10px;background:#476CFF;color:#fff;font-size:13px;font-weight:600">완료</span>
+</div>
+</div>
+</div>
+
+<div>
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">
+<span style="display:block;width:3px;height:13px;border-radius:2px;background:#6E6E6E"></span>
+<span style="font-size:15px;font-weight:700;color:#000">보고 자료</span>
+<span style="margin-left:auto;font-size:13px;font-weight:600;color:#476CFF">전체 →</span>
+</div>
+<div style="border:1px solid #E3E3E3;border-radius:12px;background:#fff;padding:14px 15px">
+<div style="display:flex;align-items:center;gap:7px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F">주간 리포트 · 7월 5주</span>
+<span style="margin-left:auto;font-size:11.5px;font-weight:600;color:#15803D;background:#DCFCE7;padding:2px 8px;border-radius:10px">새로 나옴</span>
+</div>
+<div style="margin-top:7px;font-size:14.5px;font-weight:600;color:#000;line-height:1.45">이슈 6건 대응 완료 · 예방 태스크 11건</div>
+<div style="display:flex;align-items:center;gap:10px;margin-top:12px">
+<span style="flex:1;display:flex;gap:4px">
+<span style="flex:1;height:6px;border-radius:3px;background:#22C55E"></span>
+<span style="flex:0 0 30px;height:6px;border-radius:3px;background:#F59E0B"></span>
+<span style="flex:0 0 16px;height:6px;border-radius:3px;background:#E3E3E3"></span>
+</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9F9F9F">완료 73%</span>
+</div>
+</div>
+</div>
+
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #E3E3E3;background:#fff;padding-bottom:6px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#476CFF"></span><span style="font-size:10.5px;font-weight:700;color:#476CFF">홈</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="position:relative;display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"><span style="position:absolute;top:-4px;right:-6px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#FF4E51;color:#fff;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;line-height:16px;text-align:center">3</span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">업무</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">문서함</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">알림</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:flex;flex-direction:column;justify-content:center;gap:3.5px;width:22px;height:22px"><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">전체</span></div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">"내가 막고 있는 것"</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">"결재 대기"라고 쓰면 시스템의 상태지만, <strong>"내가 막고 있는 것"</strong>은 내 책임입니다. 대기 시간을 빨간 숫자로 같이 보여주면 압력이 정확히 전달됩니다.</p>
+</div>
+</div>
+
+<div id="4b" style="display:none;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#4b" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">4b</a>
+<span style="font-size:14px;font-weight:700;color:#000">＋ 생성 — 말하거나, 고르거나</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">위는 AX에게 자연어로. 아래는 자주 쓰는 워크플로우 직행. <strong style="color:#3E3E3E">둘 다 같은 곳에 도착</strong>합니다.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="flex:1;min-height:0;position:relative;background:#FBFBFB;overflow:hidden">
+<div style="padding:12px 18px;display:flex;flex-direction:column;gap:16px;opacity:.28">
+<div style="font-size:19px;font-weight:700;color:#000">박지훈님, 좋은 아침이에요</div>
+<div style="border:1px solid #F59E0B;border-radius:13px;background:#fff;height:190px"></div>
+<div style="border:1px solid #E3E3E3;border-radius:11px;background:#fff;height:70px"></div>
+</div>
+<div style="position:absolute;inset:0;background:rgba(0,0,0,.42)"></div>
+
+<div style="position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:8px 18px 20px;box-shadow:0 -6px 24px rgba(0,0,0,.16)">
+<div style="width:38px;height:4px;border-radius:2px;background:#E3E3E3;margin:0 auto 15px"></div>
+<div style="font-size:17px;font-weight:700;color:#000;letter-spacing:-.01em">무엇을 시작할까요?</div>
+
+<div style="display:flex;align-items:center;gap:9px;margin-top:14px;border:1px solid #476CFF;border-radius:14px;background:#fff;padding:12px 14px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#F0F4FF;color:#476CFF;font-size:14px">✦</span>
+<span style="flex:1;min-width:0;font-size:14px;color:#9F9F9F">AX에게 말하기 — 예: 내일 3시 회의실 잡아줘</span>
+<span style="flex-shrink:0;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#F3F3F3;color:#6E6E6E;font-size:14px">🎤</span>
+</div>
+
+<div style="display:flex;align-items:center;gap:10px;margin:16px 0 13px">
+<span style="flex:1;height:1px;background:#E3E3E3"></span>
+<span style="font-size:11.5px;font-weight:600;color:#CFCFCF">또는 바로 시작</span>
+<span style="flex:1;height:1px;background:#E3E3E3"></span>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #E3E3E3;border-radius:13px;background:#fff;padding:14px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#FFEFEF;color:#FF4E51;font-size:18px;font-weight:700">!</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:700;color:#000">이슈 제기</div>
+<div style="margin-top:2px;font-size:12.5px;line-height:1.45;color:#9F9F9F">에러·장애를 올리면 AI가 조사해 대응 카드를 만듭니다</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #E3E3E3;border-radius:13px;background:#fff;padding:14px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#F0F4FF;color:#476CFF;font-size:17px">◷</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:700;color:#000">회의 예약</div>
+<div style="margin-top:2px;font-size:12.5px;line-height:1.45;color:#9F9F9F">시간·참석자만 말하면 방을 찾아 예약 카드로</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #E3E3E3;border-radius:13px;background:#fff;padding:14px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#FEF3C7;color:#F59E0B;font-size:17px">⌾</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:700;color:#000">의사결정 요청</div>
+<div style="margin-top:2px;font-size:12.5px;line-height:1.45;color:#9F9F9F">막힌 지점을 올려 결정권자에게 판단을 요청</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+</div>
+
+<div style="margin-top:15px;text-align:center;font-size:12px;color:#9F9F9F">어느 쪽이든 카드가 만들어지면 인박스에서 확인합니다</div>
+</div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#FEF3C7;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">확인 필요</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">현재 코드에 있는 워크플로우는 <strong>이슈(incident)</strong>와 <strong>회의실 예약</strong>입니다. 세 번째로 넣은 <strong>의사결정 요청</strong>은 <code style="font-family:'JetBrains Mono',monospace;font-size:11.5px">/decisions</code> 원장을 앱에서도 쓸 경우의 자리 — 안 쓰기로 하면 이 항목은 빼면 됩니다.</p>
+</div>
+</div>
+
+<div id="4c" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#4c" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">4c</a>
+<span style="font-size:14px;font-weight:700;color:#000">알림 — 카드로 직행</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">푸시를 탭하면 이 목록이 아니라 <strong style="color:#3E3E3E">그 카드로 바로</strong>. 목록은 놓친 것을 되짚을 때만.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:10px;padding:8px 18px 13px">
+<div style="flex:1;font-size:20px;font-weight:700;color:#000;letter-spacing:-.02em">알림</div>
+<span style="font-size:13px;font-weight:600;color:#476CFF">모두 읽음</span>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;border-top:1px solid #F3F3F3;overflow:hidden">
+
+<div style="padding:11px 18px 7px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase">오늘</div>
+
+<div style="display:flex;gap:11px;padding:13px 18px;background:#fff;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#FFEFEF;color:#FF4E51;font-size:15px;font-weight:700">!</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:700;color:#000;line-height:1.4">결재가 필요해요 — 이슈 대응 시작</div>
+<div style="margin-top:3px;font-size:13px;line-height:1.5;color:#6E6E6E">결제 승인 API 커넥션 풀 고갈 · 심각</div>
+<div style="margin-top:5px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">9:14</div>
+</div>
+<span style="flex-shrink:0;width:8px;height:8px;margin-top:5px;border-radius:50%;background:#476CFF"></span>
+</div>
+
+<div style="display:flex;gap:11px;padding:13px 18px;background:#fff;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#F0F4FF;color:#476CFF;font-size:15px">✦</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:700;color:#000;line-height:1.4">AI 조사가 완료됐어요</div>
+<div style="margin-top:3px;font-size:13px;line-height:1.5;color:#6E6E6E">재조사 반영 → plan v3 · 다시 결재할 수 있어요</div>
+<div style="margin-top:5px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">9:45</div>
+</div>
+<span style="flex-shrink:0;width:8px;height:8px;margin-top:5px;border-radius:50%;background:#476CFF"></span>
+</div>
+
+<div style="display:flex;gap:11px;padding:13px 18px;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#FEF3C7;color:#F59E0B;font-size:15px">◈</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:600;color:#3E3E3E;line-height:1.4">새 태스크가 배정됐어요</div>
+<div style="margin-top:3px;font-size:13px;line-height:1.5;color:#9F9F9F">재시도 가드 통합 테스트 추가 · 수락 대기</div>
+<div style="margin-top:5px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">8:30</div>
+</div>
+</div>
+
+<div style="padding:15px 18px 7px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase">어제</div>
+
+<div style="display:flex;gap:11px;padding:13px 18px;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#F0FDF4;color:#15803D;font-size:15px;font-weight:700">✓</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:600;color:#3E3E3E;line-height:1.4">필수 태스크가 전부 완료됐어요</div>
+<div style="margin-top:3px;font-size:13px;line-height:1.5;color:#9F9F9F">차트 생성 중복 이슈 → 회고 확정 카드 생성</div>
+<div style="margin-top:5px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">어제 18:20</div>
+</div>
+</div>
+
+<div style="display:flex;gap:11px;padding:13px 18px;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#F3F3F3;color:#6E6E6E;font-size:15px">◷</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:600;color:#3E3E3E;line-height:1.4">회의실이 예약됐어요</div>
+<div style="margin-top:3px;font-size:13px;line-height:1.5;color:#9F9F9F">8월 4일 15:00 · 3층 소회의실</div>
+<div style="margin-top:5px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">어제 14:02</div>
+</div>
+</div>
+
+<div style="padding:20px;text-align:center;font-size:12px;color:#CFCFCF">30일 이전 알림은 자동 정리됩니다</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #E3E3E3;background:#fff;padding-bottom:6px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">홈</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="position:relative;display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"><span style="position:absolute;top:-4px;right:-6px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#FF4E51;color:#fff;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;line-height:16px;text-align:center">3</span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">업무</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">문서함</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#476CFF"></span><span style="font-size:10.5px;font-weight:700;color:#476CFF">알림</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:flex;flex-direction:column;justify-content:center;gap:3.5px;width:22px;height:22px"><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">전체</span></div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">문장은 웹 그대로</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">"AI 조사가 완료됐어요", "요청이 접수됐어요" 같은 어미는 웹 활동 기록(<code style="font-family:'JetBrains Mono',monospace;font-size:11.5px">eventSentence</code>)에서 그대로 가져왔습니다. 같은 사건을 두 곳에서 다르게 부르지 않도록.</p>
+</div>
+</div>
+</div>
+
+<p style="margin:26px 0 0;max-width:1060px;font-size:12.5px;line-height:1.7;color:#6E6E6E">다음에 해볼 것 — "회고 확정 카드(게이트 ②) 화면" · "이슈 상세 타임라인" · "<a href="#4a" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;background:#DDE6FF;padding:1px 6px;border-radius:4px">4a</a>에서 홈 결재 카드 빼고 목록만" · "빈 상태·로딩·오프라인"</p>
+
+</section>
+</x-dc>
+</body>
+</html>

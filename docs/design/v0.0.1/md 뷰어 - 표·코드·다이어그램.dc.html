@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><meta name="design_doc_mode" content="canvas"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style>body{margin:0;background:#F0EEE9;font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:#476CFF;text-decoration:none}a:hover{color:#3554CC}</style></helmet>
+
+<section id="t7" style="padding:44px 48px 40px">
+
+<div style="max-width:1060px;margin-bottom:32px">
+<div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.14em;color:#476CFF">
+<span style="display:block;width:18px;height:2px;border-radius:2px;background:#476CFF"></span>TURN 7 · md 블록 처리
+</div>
+<h1 style="margin:14px 0 0;font-size:34px;font-weight:700;letter-spacing:-.03em;color:#000">표 · 코드블록 · mermaid를 390px에 담기</h1>
+<p style="margin:14px 0 0;font-size:14.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">공통 원칙: <strong>본문은 세로로만 스크롤하고, 넘치는 블록만 자기 안에서 가로로 스크롤</strong>합니다. 페이지 전체가 가로로 밀리면 읽기가 무너집니다. 넘친다는 사실은 <strong>오른쪽 페이드</strong>로 알리고, 블록마다 머리단에 무엇인지(표 컬럼 수·언어·다이어그램)를 표시해 스크롤할 가치가 있는지 먼저 판단하게 합니다.</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:38px;align-items:flex-start">
+
+<div id="7a" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#7a" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">7a</a>
+<span style="font-size:14px;font-weight:700;color:#000">표 — 첫 열 고정 + 가로 스크롤</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">첫 열(상태·키)이 사라지면 나머지 숫자가 무의미해집니다. <strong style="color:#3E3E3E">첫 열만 고정</strong>하고 나머지를 밉니다.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#9F9F9F;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">spec/spec-150-incident.md</div></div>
+<span style="flex-shrink:0;display:flex;flex-direction:column;justify-content:center;gap:3px;width:18px;height:18px"><span style="display:block;height:2px;width:14px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:10px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:12px;border-radius:2px;background:#476CFF"></span></span>
+</div>
+
+<div style="flex:1;min-height:0;background:#fff;padding:16px 18px 0;overflow:hidden">
+
+<h2 style="position:relative;margin:0 0 12px;padding-left:14px;font-size:19px;font-weight:600;letter-spacing:-.01em;color:#000">
+<span style="position:absolute;left:0;top:5px;bottom:5px;width:3px;border-radius:2px;background:#476CFF"></span>
+Task 라이프사이클
+</h2>
+<p style="margin:0 0 16px;font-size:16px;line-height:1.75;color:#000;text-wrap:pretty">저장 enum 5값과 각 상태에서 가능한 전이는 다음과 같다.</p>
+
+<div style="position:relative;border:1px solid #E3E3E3;border-radius:8px;overflow:hidden">
+<div style="display:flex;align-items:center;gap:8px;padding:8px 12px;background:#FBFBFB;border-bottom:1px solid #E3E3E3">
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.04em;color:#476CFF;text-transform:uppercase">table</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#9F9F9F">5행 × 4열</span>
+<span style="margin-left:auto;font-size:11.5px;font-weight:500;color:#9F9F9F">← 옆으로 밀기</span>
+</div>
+
+<div style="display:flex">
+<div style="flex-shrink:0;border-right:1px solid #E3E3E3;background:#fff">
+<div style="padding:9px 12px;background:#FBFBFB;border-bottom:1px solid #E3E3E3;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase">상태</div>
+<div style="padding:10px 12px;border-bottom:1px solid #E3E3E3;font-size:12.5px;font-weight:600;color:#000;white-space:nowrap">수락 대기</div>
+<div style="padding:10px 12px;border-bottom:1px solid #E3E3E3;font-size:12.5px;font-weight:600;color:#000;white-space:nowrap">대기</div>
+<div style="padding:10px 12px;border-bottom:1px solid #E3E3E3;font-size:12.5px;font-weight:600;color:#000;white-space:nowrap">진행 중</div>
+<div style="padding:10px 12px;border-bottom:1px solid #E3E3E3;font-size:12.5px;font-weight:600;color:#000;white-space:nowrap">중단</div>
+<div style="padding:10px 12px;font-size:12.5px;font-weight:600;color:#000;white-space:nowrap">완료</div>
+</div>
+
+<div style="flex:1;min-width:0;overflow:hidden">
+<div style="width:340px">
+<div style="display:grid;grid-template-columns:96px 120px 124px;background:#FBFBFB;border-bottom:1px solid #E3E3E3">
+<div style="padding:9px 12px;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase;white-space:nowrap">enum</div>
+<div style="padding:9px 12px;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase;white-space:nowrap">가능한 전이</div>
+<div style="padding:9px 12px;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase;white-space:nowrap">사유 필요</div>
+</div>
+<div style="display:grid;grid-template-columns:96px 120px 124px;border-bottom:1px solid #E3E3E3">
+<div style="padding:10px 12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#476CFF;white-space:nowrap">accept_pending</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#3E3E3E;white-space:nowrap">수락 · 거부</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#FF4E51;white-space:nowrap">거부 시 필수</div>
+</div>
+<div style="display:grid;grid-template-columns:96px 120px 124px;border-bottom:1px solid #E3E3E3">
+<div style="padding:10px 12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#476CFF;white-space:nowrap">todo</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#3E3E3E;white-space:nowrap">시작</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#9F9F9F;white-space:nowrap">—</div>
+</div>
+<div style="display:grid;grid-template-columns:96px 120px 124px;border-bottom:1px solid #E3E3E3">
+<div style="padding:10px 12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#476CFF;white-space:nowrap">in_progress</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#3E3E3E;white-space:nowrap">완료 · 중단</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#FF4E51;white-space:nowrap">중단 시 필수</div>
+</div>
+<div style="display:grid;grid-template-columns:96px 120px 124px;border-bottom:1px solid #E3E3E3">
+<div style="padding:10px 12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#476CFF;white-space:nowrap">blocked</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#3E3E3E;white-space:nowrap">재개</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#9F9F9F;white-space:nowrap">—</div>
+</div>
+<div style="display:grid;grid-template-columns:96px 120px 124px">
+<div style="padding:10px 12px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#476CFF;white-space:nowrap">done</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#9F9F9F;white-space:nowrap">종결</div>
+<div style="padding:10px 12px;font-size:12.5px;color:#9F9F9F;white-space:nowrap">—</div>
+</div>
+</div>
+</div>
+</div>
+
+<span style="position:absolute;top:35px;right:0;bottom:0;width:26px;background:linear-gradient(to right,rgba(255,255,255,0),#fff)"></span>
+</div>
+
+<p style="margin:16px 0 0;font-size:16px;line-height:1.75;color:#000;text-wrap:pretty">중단·거부는 사유가 필수다. 사유는 활동 기록에 남아 공유된다.</p>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">머리단에 "5행 × 4열"</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">표를 다 볼 가치가 있는지 먼저 알려줍니다. 4열이면 밀어서 보고, 12열이면 <strong>가로 모드로 돌리라</strong>는 안내를 대신 띄우는 게 낫습니다.</p>
+</div>
+</div>
+
+<div id="7b" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#7b" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">7b</a>
+<span style="font-size:14px;font-weight:700;color:#000">코드블록 — 줄바꿈 금지, 복사 우선</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">코드는 강제 줄바꿈하면 의미가 깨집니다. 원문 유지 + 가로 스크롤, 그리고 <strong style="color:#3E3E3E">복사가 가장 큰 버튼</strong>.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#9F9F9F;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">runbook/payments-pool.md</div></div>
+<span style="flex-shrink:0;display:flex;flex-direction:column;justify-content:center;gap:3px;width:18px;height:18px"><span style="display:block;height:2px;width:14px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:10px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:12px;border-radius:2px;background:#476CFF"></span></span>
+</div>
+
+<div style="flex:1;min-height:0;background:#fff;padding:16px 18px 0;overflow:hidden">
+
+<h2 style="position:relative;margin:0 0 12px;padding-left:14px;font-size:19px;font-weight:600;letter-spacing:-.01em;color:#000">
+<span style="position:absolute;left:0;top:5px;bottom:5px;width:3px;border-radius:2px;background:#476CFF"></span>
+즉시 조치
+</h2>
+
+<ol style="margin:0 0 16px;padding-left:4px;list-style:none">
+<li style="position:relative;padding-left:34px;margin:11px 0;font-size:16px;line-height:1.75;color:#000">
+<span style="position:absolute;left:0;top:4px;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 6px;border-radius:4px;line-height:1.4;min-width:24px;text-align:center">01</span>
+현재 풀 사용률을 확인한다
+</li>
+</ol>
+
+<div style="position:relative;margin:0 0 16px;border:1px solid #E3E3E3;border-radius:8px;overflow:hidden;background:#F3F3F3">
+<div style="display:flex;align-items:center;gap:8px;padding:8px 12px;background:#FBFBFB;border-bottom:1px solid #E3E3E3">
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.04em;color:#476CFF;text-transform:uppercase">sql</span>
+<span style="margin-left:auto;display:inline-flex;align-items:center;height:26px;padding:0 11px;border-radius:7px;background:#476CFF;color:#fff;font-size:11.5px;font-weight:600">복사</span>
+</div>
+<div style="padding:11px 13px;overflow:hidden">
+<div style="width:520px;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.7;color:#000;white-space:pre">SELECT count(*), state FROM pg_stat_activity
+  WHERE datname = 'medi' GROUP BY state;</div>
+</div>
+<span style="position:absolute;top:35px;right:0;bottom:0;width:26px;background:linear-gradient(to right,rgba(243,243,243,0),#F3F3F3)"></span>
+</div>
+
+<ol style="margin:0 0 16px;padding-left:4px;list-style:none">
+<li style="position:relative;padding-left:34px;margin:11px 0;font-size:16px;line-height:1.75;color:#000">
+<span style="position:absolute;left:0;top:4px;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 6px;border-radius:4px;line-height:1.4;min-width:24px;text-align:center">02</span>
+풀 상한을 올려 재배포한다
+</li>
+</ol>
+
+<div style="position:relative;border:1px solid #E3E3E3;border-radius:8px;overflow:hidden;background:#F3F3F3">
+<div style="display:flex;align-items:center;gap:8px;padding:8px 12px;background:#FBFBFB;border-bottom:1px solid #E3E3E3">
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.04em;color:#476CFF;text-transform:uppercase">yaml</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#9F9F9F">6줄</span>
+<span style="margin-left:auto;display:inline-flex;align-items:center;height:26px;padding:0 11px;border-radius:7px;background:#476CFF;color:#fff;font-size:11.5px;font-weight:600">복사</span>
+</div>
+<div style="padding:11px 13px;overflow:hidden">
+<div style="width:430px;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.7;color:#000;white-space:pre">db:
+  pool_size: 50
+  max_overflow: 20
+  pool_timeout: 10
+  pool_recycle: 1800</div>
+</div>
+<span style="position:absolute;top:35px;right:0;bottom:0;width:26px;background:linear-gradient(to right,rgba(243,243,243,0),#F3F3F3)"></span>
+</div>
+
+<blockquote style="margin:16px 0 0;padding:12px 15px;border-left:2px solid #476CFF;background:#DDE6FF;color:#3E3E3E;border-radius:0 6px 6px 0;font-size:14.5px;line-height:1.65">
+상한을 올리기 전에 DB max_connections 여유를 먼저 확인한다.
+</blockquote>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">복사가 브랜드 버튼</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">웹에서는 복사가 회색 텍스트 링크지만, 모바일에서 런북 코드를 보는 이유는 대개 <strong>어딘가에 붙여넣기 위해서</strong>입니다. 그래서 여기서만 위계를 올렸습니다.</p>
+</div>
+</div>
+
+<div id="7c" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#7c" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">7c</a>
+<span style="font-size:14px;font-weight:700;color:#000">mermaid — 본문에선 미리보기</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">본문에 축소해 넣으면 아무것도 안 읽힙니다. <strong style="color:#3E3E3E">넓이·노드 수를 알려주고 전체화면으로</strong> 넘깁니다.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#9F9F9F;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">spec/spec-150-incident.md</div></div>
+<span style="flex-shrink:0;display:flex;flex-direction:column;justify-content:center;gap:3px;width:18px;height:18px"><span style="display:block;height:2px;width:14px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:10px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:12px;border-radius:2px;background:#476CFF"></span></span>
+</div>
+
+<div style="flex:1;min-height:0;background:#fff;padding:16px 18px 0;overflow:hidden">
+
+<h2 style="position:relative;margin:0 0 12px;padding-left:14px;font-size:19px;font-weight:600;letter-spacing:-.01em;color:#000">
+<span style="position:absolute;left:0;top:5px;bottom:5px;width:3px;border-radius:2px;background:#476CFF"></span>
+상태 전이 다이어그램
+</h2>
+<p style="margin:0 0 16px;font-size:16px;line-height:1.75;color:#000;text-wrap:pretty">런 상태와 결재 게이트의 관계는 다음과 같다.</p>
+
+<div style="border:1px solid #E3E3E3;border-radius:8px;overflow:hidden;background:#FBFBFB">
+<div style="display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid #E3E3E3;background:#FBFBFB">
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.04em;color:#476CFF;text-transform:uppercase">mermaid</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#9F9F9F">노드 9 · 폭 1180px</span>
+<span style="margin-left:auto;font-size:11.5px;font-weight:600;color:#476CFF">원문</span>
+</div>
+
+<div style="position:relative;height:168px;overflow:hidden;background:repeating-linear-gradient(0deg,#E3E3E3 0 1px,transparent 1px 22px),repeating-linear-gradient(90deg,#E3E3E3 0 1px,transparent 1px 22px),#fff">
+<div style="position:absolute;inset:0;display:flex;align-items:center;gap:9px;padding:0 16px;transform:scale(.62);transform-origin:left center">
+<span style="flex-shrink:0;display:grid;place-items:center;height:38px;padding:0 14px;border-radius:8px;border:1.5px solid #F59E0B;background:#FEF3C7;font-size:13px;font-weight:600;color:#000;white-space:nowrap">awaiting_declare</span>
+<span style="flex-shrink:0;color:#9F9F9F;font-size:15px">→</span>
+<span style="flex-shrink:0;display:grid;place-items:center;height:38px;padding:0 14px;border-radius:8px;border:1.5px solid #476CFF;background:#F0F4FF;font-size:13px;font-weight:600;color:#000;white-space:nowrap">responding</span>
+<span style="flex-shrink:0;color:#9F9F9F;font-size:15px">→</span>
+<span style="flex-shrink:0;display:grid;place-items:center;height:38px;padding:0 14px;border-radius:8px;border:1.5px solid #476CFF;background:#F0F4FF;font-size:13px;font-weight:600;color:#000;white-space:nowrap">review_draft</span>
+<span style="flex-shrink:0;color:#9F9F9F;font-size:15px">→</span>
+<span style="flex-shrink:0;display:grid;place-items:center;height:38px;padding:0 14px;border-radius:8px;border:1.5px solid #F59E0B;background:#FEF3C7;font-size:13px;font-weight:600;color:#000;white-space:nowrap">finalize_pending</span>
+</div>
+<span style="position:absolute;inset:0;background:linear-gradient(to right,rgba(255,255,255,0) 50%,rgba(255,255,255,.92))"></span>
+<span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:21px;background:#000;color:#fff;font-size:13.5px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.22)">
+<span style="display:block;width:14px;height:14px;border:1.6px solid #fff;border-radius:3px"></span>전체화면으로 보기
+</span>
+</div>
+</div>
+
+<p style="margin:16px 0 0;font-size:16px;line-height:1.75;color:#000;text-wrap:pretty">각 게이트는 <span style="font-family:'JetBrains Mono',monospace;font-size:13.5px;padding:2px 6px;background:#F3F3F3;border:1px solid #E3E3E3;border-radius:4px;color:#476CFF;font-weight:500">plan_version</span> 을 올리며 되돌릴 수 없다.</p>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">"폭 1180px" 을 밝힌다</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">다이어그램이 화면의 3배라는 걸 알면 사용자가 전체화면을 누를지 그냥 넘길지 판단할 수 있습니다. 미리보기는 <strong>있다는 사실만</strong> 전달하는 역할.</p>
+</div>
+</div>
+
+<div id="7d" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#7d" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#fff;background:#476CFF;padding:3px 8px;border-radius:5px">7d</a>
+<span style="font-size:14px;font-weight:700;color:#000">전체화면 다이어그램 — 가로 + 핀치</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">가로로 돌려 최대 폭 확보, 핀치 줌·드래그. 웹의 <strong style="color:#3E3E3E">± 줌 버튼</strong>도 같이 둡니다.</p>
+
+<div style="width:800px;height:390px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;gap:12px;padding:11px 22px 9px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#fff">9:41</span>
+<span style="margin-left:auto;display:block;width:16px;height:9px;border:1.2px solid #fff;border-radius:2px;opacity:.75"></span>
+</div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:0 22px 11px">
+<span style="font-size:19px;color:#fff;line-height:1">✕</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:600;color:#fff">상태 전이 다이어그램</div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9F9F9F">노드 9 · 폭 1180px</div>
+</div>
+<span style="flex-shrink:0;font-size:12.5px;font-weight:600;color:#97B5FF">원문</span>
+</div>
+
+<div style="flex:1;min-height:0;position:relative;background:#3E3E3E;overflow:hidden">
+<div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 26px)"></div>
+
+<div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:9px;width:716px">
+<div style="display:flex;align-items:center;gap:9px">
+<span style="display:grid;place-items:center;height:40px;padding:0 15px;border-radius:9px;border:1.5px solid #F59E0B;background:#FEF3C7;font-size:13.5px;font-weight:600;color:#000;white-space:nowrap">awaiting_declare</span>
+<span style="color:#CFCFCF;font-size:15px">→</span>
+<span style="display:grid;place-items:center;height:40px;padding:0 15px;border-radius:9px;border:1.5px solid #476CFF;background:#F0F4FF;font-size:13.5px;font-weight:600;color:#000;white-space:nowrap">responding</span>
+<span style="color:#CFCFCF;font-size:15px">→</span>
+<span style="display:grid;place-items:center;height:40px;padding:0 15px;border-radius:9px;border:1.5px solid #476CFF;background:#F0F4FF;font-size:13.5px;font-weight:600;color:#000;white-space:nowrap">review_draft</span>
+</div>
+<span style="color:#CFCFCF;font-size:15px">↓</span>
+<div style="display:flex;align-items:center;gap:9px">
+<span style="display:grid;place-items:center;height:40px;padding:0 15px;border-radius:9px;border:1.5px solid #F59E0B;background:#FEF3C7;font-size:13.5px;font-weight:600;color:#000;white-space:nowrap">finalize_pending</span>
+<span style="color:#CFCFCF;font-size:15px">→</span>
+<span style="display:grid;place-items:center;height:40px;padding:0 15px;border-radius:9px;border:1.5px solid #476CFF;background:#F0F4FF;font-size:13.5px;font-weight:600;color:#000;white-space:nowrap">tasks_in_progress</span>
+<span style="color:#CFCFCF;font-size:15px">→</span>
+<span style="display:grid;place-items:center;height:40px;padding:0 15px;border-radius:9px;border:1.5px solid #F59E0B;background:#FEF3C7;font-size:13.5px;font-weight:600;color:#000;white-space:nowrap">feedback_pending</span>
+</div>
+<span style="color:#CFCFCF;font-size:15px">↓</span>
+<div style="display:flex;align-items:center;gap:9px">
+<span style="display:grid;place-items:center;height:40px;padding:0 17px;border-radius:9px;border:1.5px solid #22C55E;background:#DCFCE7;font-size:13.5px;font-weight:700;color:#15803D;white-space:nowrap">done</span>
+<span style="display:grid;place-items:center;height:40px;padding:0 15px;border-radius:9px;border:1.5px solid #D6D6D6;background:#F3F3F3;font-size:13.5px;font-weight:600;color:#6E6E6E;white-space:nowrap">rejected</span>
+</div>
+</div>
+
+<div style="position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:1px;border-radius:10px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.3)">
+<span style="display:grid;place-items:center;width:42px;height:42px;background:rgba(255,255,255,.94);color:#3E3E3E;font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:600">+</span>
+<span style="display:grid;place-items:center;width:42px;height:42px;background:rgba(255,255,255,.94);color:#3E3E3E;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600">100%</span>
+<span style="display:grid;place-items:center;width:42px;height:42px;background:rgba(255,255,255,.94);color:#3E3E3E;font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:600">−</span>
+</div>
+
+<div style="position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px;border-radius:17px;background:rgba(0,0,0,.55);color:#fff;font-size:12px">
+<span style="display:block;width:13px;height:13px;border:1.4px solid #fff;border-radius:3px"></span>핀치로 확대 · 드래그로 이동
+</div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">어두운 배경 · 그리드 유지</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">전체화면은 문서에서 <strong>잠깐 나갔다 오는 모드</strong>라 배경을 어둡게 해 경계를 만듭니다. 웹 mermaid 카드의 격자 배경은 그대로 살려 도면이라는 느낌을 유지합니다.</p>
+</div>
+</div>
+</div>
+
+<p style="margin:26px 0 0;max-width:1060px;font-size:12.5px;line-height:1.7;color:#6E6E6E">다음에 해볼 것 — "검색 결과 화면" · "빈 상태·로딩·오프라인 묶어서" · "Flutter 핸드오프 문서"</p>
+
+</section>
+</x-dc>
+</body>
+</html>

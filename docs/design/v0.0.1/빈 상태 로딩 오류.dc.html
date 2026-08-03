@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><meta name="design_doc_mode" content="canvas"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style>body{margin:0;background:#F0EEE9;font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:#476CFF;text-decoration:none}a:hover{color:#3554CC}</style></helmet>
+
+<section id="t8" style="padding:44px 48px 40px">
+
+<div style="max-width:1060px;margin-bottom:32px">
+<div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.14em;color:#476CFF">
+<span style="display:block;width:18px;height:2px;border-radius:2px;background:#476CFF"></span>TURN 8 · 상태
+</div>
+<h1 style="margin:14px 0 0;font-size:34px;font-weight:700;letter-spacing:-.03em;color:#000">빈 상태 · 로딩 · 오류 · 오프라인</h1>
+<p style="margin:14px 0 0;font-size:14.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">결재가 0건인 상태는 <strong>사고가 아니라 목표</strong>입니다 — 그 화면이 가장 자주 보일 수도 있습니다. 그래서 "비어 있음"이 아니라 <strong>"다 처리했음"</strong>으로 말합니다. 반대로 로딩·오류는 결재라는 행위 자체가 <strong>돌이킬 수 없는 쓰기</strong>라서, 실패했을 때 사용자가 "눌린 건가?"를 의심하지 않게 상태를 못 박아야 합니다.</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:38px;align-items:flex-start">
+
+<div id="8a" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#8a" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">8a</a>
+<span style="font-size:14px;font-weight:700;color:#000">빈 인박스 — 성취로 말하기</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">"결재할 게 없습니다"가 아니라 <strong style="color:#3E3E3E">"다 처리했어요"</strong>. 그리고 다음에 할 일로 안내.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="padding:8px 18px 0">
+<div style="font-size:20px;font-weight:700;color:#000;letter-spacing:-.02em">업무</div>
+<div style="display:inline-flex;align-items:center;gap:3px;margin-top:12px;padding:3px;border-radius:11px;background:#F3F3F3">
+<span style="display:inline-flex;align-items:center;height:34px;padding:0 15px;border-radius:9px;background:#fff;font-size:13.5px;font-weight:700;color:#476CFF;box-shadow:0 1px 2px rgba(0,0,0,.07)">인박스</span>
+<span style="display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 15px;border-radius:9px;font-size:13.5px;font-weight:600;color:#6E6E6E">태스크<span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#6E6E6E;background:#E3E3E3;padding:1px 6px;border-radius:8px">2</span></span>
+</div>
+<div style="height:12px"></div>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;border-top:1px solid #F3F3F3;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 32px;text-align:center">
+<span style="display:grid;place-items:center;width:60px;height:60px;border-radius:20px;background:#DCFCE7;color:#15803D;font-size:26px;font-weight:700">✓</span>
+<div style="margin-top:18px;font-size:19px;font-weight:700;color:#000;letter-spacing:-.01em">결재를 다 처리했어요</div>
+<p style="margin:9px 0 0;font-size:14px;line-height:1.7;color:#6E6E6E;text-wrap:pretty">오늘 3건을 승인했습니다. 새 카드가 올라오면 알림으로 알려드려요.</p>
+<div style="display:flex;align-items:center;gap:0;margin-top:22px;border:1px solid #E3E3E3;border-radius:12px;background:#fff;overflow:hidden;width:100%">
+<div style="flex:1;padding:13px 0;text-align:center">
+<div style="font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:700;color:#15803D;line-height:1">3</div>
+<div style="margin-top:4px;font-size:11.5px;color:#9F9F9F">오늘 처리</div>
+</div>
+<span style="width:1px;align-self:stretch;background:#F3F3F3"></span>
+<div style="flex:1;padding:13px 0;text-align:center">
+<div style="font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:700;color:#476CFF;line-height:1">2</div>
+<div style="margin-top:4px;font-size:11.5px;color:#9F9F9F">진행 태스크</div>
+</div>
+</div>
+<span style="display:grid;place-items:center;width:100%;height:48px;margin-top:12px;border-radius:12px;background:#476CFF;color:#fff;font-size:14.5px;font-weight:600">내 태스크 보기</span>
+<span style="margin-top:14px;font-size:13px;font-weight:500;color:#9F9F9F">처리한 카드 15건 보기</span>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #E3E3E3;background:#fff;padding-bottom:6px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">홈</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#476CFF"></span><span style="font-size:10.5px;font-weight:700;color:#476CFF">업무</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">문서함</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">알림</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:flex;flex-direction:column;justify-content:center;gap:3.5px;width:22px;height:22px"><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">전체</span></div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">하단 탭 배지도 사라진다</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">빨간 배지가 없는 상태가 이 앱의 <strong>기분 좋은 기본값</strong>입니다. 배지를 0으로 표시하지 말고 완전히 없애야 그 대비가 살아납니다.</p>
+</div>
+</div>
+
+<div id="8b" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#8b" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">8b</a>
+<span style="font-size:14px;font-weight:700;color:#000">로딩 — 스켈레톤, 스피너 아님</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">카드 구조를 미리 보여주면 체감이 짧습니다. <strong style="color:#3E3E3E">헤더·세그먼트는 즉시</strong> 그리고 목록만 스켈레톤.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="padding:8px 18px 0">
+<div style="font-size:20px;font-weight:700;color:#000;letter-spacing:-.02em">업무</div>
+<div style="display:inline-flex;align-items:center;gap:3px;margin-top:12px;padding:3px;border-radius:11px;background:#F3F3F3">
+<span style="display:inline-flex;align-items:center;height:34px;padding:0 15px;border-radius:9px;background:#fff;font-size:13.5px;font-weight:700;color:#476CFF;box-shadow:0 1px 2px rgba(0,0,0,.07)">인박스</span>
+<span style="display:inline-flex;align-items:center;height:34px;padding:0 15px;border-radius:9px;font-size:13.5px;font-weight:600;color:#6E6E6E">태스크</span>
+</div>
+<div style="display:flex;gap:6px;margin-top:12px;padding-bottom:12px">
+<span style="display:block;width:62px;height:28px;border-radius:14px;background:#E3E3E3"></span>
+<span style="display:block;width:72px;height:28px;border-radius:14px;background:#F3F3F3"></span>
+</div>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;border-top:1px solid #F3F3F3;padding:14px 18px;display:flex;flex-direction:column;gap:10px">
+
+<div style="display:flex;gap:0;border:1px solid #E3E3E3;border-radius:12px;background:#fff;overflow:hidden">
+<span style="flex-shrink:0;width:4px;background:#E3E3E3"></span>
+<div style="flex:1;min-width:0;padding:13px 14px">
+<div style="display:flex;gap:6px;margin-bottom:9px">
+<span style="display:block;width:66px;height:20px;border-radius:10px;background:#E3E3E3"></span>
+<span style="display:block;width:44px;height:20px;border-radius:10px;background:#F3F3F3"></span>
+<span style="margin-left:auto;display:block;width:32px;height:20px;border-radius:10px;background:#F3F3F3"></span>
+</div>
+<span style="display:block;width:74%;height:16px;border-radius:5px;background:#E3E3E3"></span>
+<span style="display:block;width:100%;height:12px;margin-top:9px;border-radius:5px;background:#F3F3F3"></span>
+<span style="display:block;width:58%;height:12px;margin-top:6px;border-radius:5px;background:#F3F3F3"></span>
+</div>
+</div>
+
+<div style="display:flex;gap:0;border:1px solid #E3E3E3;border-radius:12px;background:#fff;overflow:hidden;opacity:.72">
+<span style="flex-shrink:0;width:4px;background:#E3E3E3"></span>
+<div style="flex:1;min-width:0;padding:13px 14px">
+<div style="display:flex;gap:6px;margin-bottom:9px">
+<span style="display:block;width:66px;height:20px;border-radius:10px;background:#E3E3E3"></span>
+<span style="display:block;width:38px;height:20px;border-radius:10px;background:#F3F3F3"></span>
+</div>
+<span style="display:block;width:62%;height:16px;border-radius:5px;background:#E3E3E3"></span>
+<span style="display:block;width:88%;height:12px;margin-top:9px;border-radius:5px;background:#F3F3F3"></span>
+</div>
+</div>
+
+<div style="display:flex;gap:0;border:1px solid #E3E3E3;border-radius:12px;background:#fff;overflow:hidden;opacity:.44">
+<span style="flex-shrink:0;width:4px;background:#E3E3E3"></span>
+<div style="flex:1;min-width:0;padding:13px 14px">
+<div style="display:flex;gap:6px;margin-bottom:9px">
+<span style="display:block;width:66px;height:20px;border-radius:10px;background:#E3E3E3"></span>
+</div>
+<span style="display:block;width:68%;height:16px;border-radius:5px;background:#E3E3E3"></span>
+<span style="display:block;width:80%;height:12px;margin-top:9px;border-radius:5px;background:#F3F3F3"></span>
+</div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #E3E3E3;background:#fff;padding-bottom:6px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">홈</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#476CFF"></span><span style="font-size:10.5px;font-weight:700;color:#476CFF">업무</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">문서함</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">알림</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:flex;flex-direction:column;justify-content:center;gap:3.5px;width:22px;height:22px"><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">전체</span></div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">아래로 갈수록 흐리게</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">3개를 같은 진하기로 깔면 실제 카드처럼 보여서 탭하려 합니다. 페이드로 <strong>"아직 데이터가 아님"</strong>을 알립니다.</p>
+</div>
+</div>
+
+<div id="8c" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#8c" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#fff;background:#476CFF;padding:3px 8px;border-radius:5px">8c</a>
+<span style="font-size:14px;font-weight:700;color:#000">결재 실패 — 가장 중요한 오류</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">승인을 눌렀는데 실패한 상황. <strong style="color:#3E3E3E">처리되지 않았다는 사실을 단정</strong>하고, 입력했던 내용은 지키고, 재시도를 크게.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:700;color:#000">이슈 대응 시작 승인</div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9F9F9F">plan v2</div>
+</div>
+<span style="font-size:11.5px;font-weight:600;color:#FF4E51;background:#FFEFEF;padding:4px 9px;border-radius:11px">심각</span>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;padding:15px 18px;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+
+<div style="border:1px solid #FF4E51;border-radius:12px;background:#FFEFEF;padding:14px 15px">
+<div style="display:flex;align-items:center;gap:9px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#FF4E51;color:#fff;font-size:14px;font-weight:700">!</span>
+<div style="font-size:14.5px;font-weight:700;color:#000">승인이 처리되지 않았어요</div>
+</div>
+<p style="margin:9px 0 0;font-size:13.5px;line-height:1.65;color:#3E3E3E;text-wrap:pretty">서버 연결이 끊겼습니다. <strong>이 이슈의 대응은 아직 시작되지 않았고</strong>, 태스크도 배정되지 않았습니다.</p>
+<div style="margin-top:11px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#9F9F9F">09:41:22 · 요청 시간 초과 (10s)</div>
+</div>
+
+<div style="border:1px solid #E3E3E3;border-radius:12px;background:#fff;padding:13px 14px">
+<div style="font-size:11px;font-weight:600;letter-spacing:.04em;color:#9F9F9F;text-transform:uppercase">보관된 내 입력</div>
+<div style="margin-top:8px;font-size:13.5px;line-height:1.6;color:#000">즉시 배포 승인 — 14시 릴리스 창구 대기 없이 진행</div>
+<div style="margin-top:8px;font-size:12px;color:#476CFF">다시 시도하면 이 내용이 그대로 전송됩니다</div>
+</div>
+
+<div style="border:1px solid #E3E3E3;border-radius:12px;background:#fff;padding:14px 15px">
+<div style="font-size:16.5px;font-weight:700;color:#000;line-height:1.4">결제 승인 API 커넥션 풀 고갈</div>
+<div style="margin-top:7px;font-size:13.5px;line-height:1.55;color:#6E6E6E">AI 조사 완료 — 커넥션 반납 누락 추정. 풀 상한 상향 후 즉시 배포 권고.</div>
+</div>
+
+<div style="display:flex;align-items:flex-start;gap:9px;border:1px dashed #D6D6D6;border-radius:11px;background:#fff;padding:12px 14px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:18px;height:18px;margin-top:1px;border-radius:50%;background:#F3F3F3;color:#6E6E6E;font-size:11px;font-weight:700">i</span>
+<div style="font-size:12.5px;line-height:1.65;color:#6E6E6E;text-wrap:pretty">같은 승인을 두 번 눌러도 안전합니다 — 서버가 중복 요청을 한 번으로 처리합니다.</div>
+</div>
+</div>
+
+<div style="border-top:1px solid #E3E3E3;background:#fff;padding:11px 18px 14px">
+<div style="display:flex;gap:8px">
+<span style="flex-shrink:0;display:grid;place-items:center;height:48px;padding:0 18px;border-radius:12px;background:#fff;border:1px solid #D6D6D6;color:#3E3E3E;font-size:14.5px;font-weight:600">나중에</span>
+<span style="flex:1;display:grid;place-items:center;height:48px;border-radius:12px;background:#476CFF;color:#fff;font-size:15px;font-weight:700">다시 시도</span>
+</div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">"안 됐다"를 단정할 것</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">"오류가 발생했습니다" 같은 문장은 <strong>처리됐는지 안 됐는지</strong>를 알려주지 않아서, 사용자가 웹을 열어 확인하게 만듭니다. 되돌릴 수 없는 쓰기에서는 결과를 못 박는 게 가장 중요합니다.</p>
+</div>
+</div>
+
+<div id="8d" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#8d" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">8d</a>
+<span style="font-size:14px;font-weight:700;color:#000">오프라인 — 읽기는 되고, 쓰기는 막기</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">캐시된 카드는 보여주되 <strong style="color:#3E3E3E">결재 버튼은 잠급니다</strong>. 대기열에 넣어 나중에 자동 전송하는 건 위험합니다 — 결재는 지연되면 안 되는 판단입니다.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:flex;align-items:center;gap:5px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;color:#F59E0B">오프라인</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></span></div>
+
+<div style="display:flex;align-items:center;gap:9px;padding:9px 18px 10px;background:#FEF3C7;border-bottom:1px solid #F59E0B">
+<span style="flex-shrink:0;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#F59E0B;color:#fff;font-size:12px;font-weight:700">!</span>
+<div style="flex:1;min-width:0;font-size:13px;font-weight:600;color:#000">오프라인 — 9:38 기준 정보</div>
+<span style="flex-shrink:0;font-size:12.5px;font-weight:600;color:#3554CC">새로고침</span>
+</div>
+
+<div style="padding:11px 18px 0">
+<div style="font-size:20px;font-weight:700;color:#000;letter-spacing:-.02em">업무</div>
+<div style="display:inline-flex;align-items:center;gap:3px;margin-top:12px;padding:3px;border-radius:11px;background:#F3F3F3">
+<span style="display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 15px;border-radius:9px;background:#fff;font-size:13.5px;font-weight:700;color:#476CFF;box-shadow:0 1px 2px rgba(0,0,0,.07)">인박스<span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#fff;background:#FF4E51;padding:1px 6px;border-radius:8px">3</span></span>
+<span style="display:inline-flex;align-items:center;height:34px;padding:0 15px;border-radius:9px;font-size:13.5px;font-weight:600;color:#6E6E6E">태스크</span>
+</div>
+<div style="height:12px"></div>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;border-top:1px solid #F3F3F3;padding:14px 18px;display:flex;flex-direction:column;gap:10px;overflow:hidden">
+
+<div style="display:flex;gap:0;border:1px solid #E3E3E3;border-radius:12px;background:#fff;overflow:hidden">
+<span style="flex-shrink:0;width:4px;background:#FF4E51"></span>
+<div style="flex:1;min-width:0;padding:13px 14px">
+<div style="display:flex;align-items:center;gap:6px;margin-bottom:7px;flex-wrap:wrap">
+<span style="display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;color:#F59E0B;background:#FEF3C7;padding:3px 8px;border-radius:11px"><span style="width:5px;height:5px;border-radius:50%;background:#F59E0B"></span>승인 대기</span>
+<span style="font-size:11.5px;font-weight:600;color:#FF4E51;background:#FFEFEF;padding:3px 8px;border-radius:11px">심각</span>
+<span style="margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">12분</span>
+</div>
+<div style="font-size:15px;font-weight:700;color:#000;line-height:1.35">이슈 대응 시작 승인</div>
+<div style="margin-top:4px;font-size:13.5px;line-height:1.5;color:#3E3E3E">결제 승인 API 커넥션 풀 고갈</div>
+<div style="display:flex;align-items:center;gap:8px;margin-top:12px">
+<span style="flex:1;display:grid;place-items:center;height:42px;border-radius:11px;background:#F3F3F3;border:1px solid #E3E3E3;color:#9F9F9F;font-size:13.5px;font-weight:600">연결되면 결재할 수 있어요</span>
+</div>
+</div>
+</div>
+
+<div style="display:flex;gap:0;border:1px solid #E3E3E3;border-radius:12px;background:#fff;overflow:hidden;opacity:.78">
+<span style="flex-shrink:0;width:4px;background:#476CFF"></span>
+<div style="flex:1;min-width:0;padding:13px 14px">
+<div style="display:flex;align-items:center;gap:6px;margin-bottom:7px">
+<span style="display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;color:#F59E0B;background:#FEF3C7;padding:3px 8px;border-radius:11px"><span style="width:5px;height:5px;border-radius:50%;background:#F59E0B"></span>승인 대기</span>
+<span style="font-size:11.5px;font-weight:600;color:#476CFF;background:#F0F4FF;padding:3px 8px;border-radius:11px">보통</span>
+</div>
+<div style="font-size:15px;font-weight:700;color:#000;line-height:1.35">회고 문서 및 예방 Task 확정</div>
+<div style="margin-top:4px;font-size:13.5px;line-height:1.5;color:#3E3E3E">차트 생성 중복 이슈 — 예방 태스크 4건</div>
+</div>
+</div>
+
+<div style="display:flex;align-items:flex-start;gap:9px;border:1px dashed #D6D6D6;border-radius:11px;background:#fff;padding:12px 14px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:18px;height:18px;margin-top:1px;border-radius:50%;background:#F3F3F3;color:#6E6E6E;font-size:11px;font-weight:700">i</span>
+<div style="font-size:12.5px;line-height:1.65;color:#6E6E6E;text-wrap:pretty">문서함의 <strong style="color:#3E3E3E">최근 읽은 문서</strong>는 오프라인에서도 열립니다.</div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #E3E3E3;background:#fff;padding-bottom:6px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">홈</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="position:relative;display:block;width:22px;height:22px;border-radius:7px;background:#476CFF"><span style="position:absolute;top:-4px;right:-6px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#FF4E51;color:#fff;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;line-height:16px;text-align:center">3</span></span><span style="font-size:10.5px;font-weight:700;color:#476CFF">업무</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">문서함</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">알림</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:flex;flex-direction:column;justify-content:center;gap:3.5px;width:22px;height:22px"><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">전체</span></div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#FEF3C7;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">기준 시각을 밝힌다</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">"9:38 기준"이 없으면 3건이 지금도 3건인지 알 수 없습니다. 오프라인 배너는 <strong>연결 상태가 아니라 데이터의 나이</strong>를 알리는 게 목적입니다.</p>
+</div>
+</div>
+</div>
+
+<p style="margin:26px 0 0;max-width:1060px;font-size:12.5px;line-height:1.7;color:#6E6E6E">남은 것 — "Flutter 핸드오프 문서" · "검색 결과 화면" · "이슈 상세 타임라인"</p>
+
+</section>
+</x-dc>
+</body>
+</html>

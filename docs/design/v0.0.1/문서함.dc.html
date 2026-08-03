@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><meta name="design_doc_mode" content="canvas"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style>body{margin:0;background:#F0EEE9;font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:#476CFF;text-decoration:none}a:hover{color:#3554CC}</style></helmet>
+
+<section id="t6" style="padding:44px 48px 40px">
+
+<div style="max-width:1060px;margin-bottom:32px">
+<div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.14em;color:#476CFF">
+<span style="display:block;width:18px;height:2px;border-radius:2px;background:#476CFF"></span>TURN 6 · 문서함
+</div>
+<h1 style="margin:14px 0 0;font-size:34px;font-weight:700;letter-spacing:-.03em;color:#000">문서함 — 도서관 + 부서문서함, 읽기 전용</h1>
+<p style="margin:14px 0 0;font-size:14.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">3번째 탭을 <strong>문서함</strong>으로 바꾸고 안에 <strong>도서관</strong>(전사 정본)과 <strong>부서문서함</strong>(우리 부서)을 세그먼트로 넣었습니다. 둘은 권한과 성격이 다르지만 사용자가 하는 일은 같습니다 — 찾아서 읽기. 그래서 탭 두 개로 나누지 않고 한 탭 안 두 소스로 뒀습니다.</p>
+<p style="margin:12px 0 0;font-size:14.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">전부 md 문서라 <strong>읽기 전용 뷰어의 타이포그래피가 이 탭의 전부</strong>입니다. 웹 <code style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#476CFF">globals.css</code>의 <code style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#476CFF">.md-a</code> prose 규칙(h2 브랜드 바, 번호 목록 mono 배지, 인라인 코드 칩, 인용문, frontmatter 헤더)을 모바일 크기로 그대로 옮겼습니다.</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:38px;align-items:flex-start">
+
+<div id="6a" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#6a" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">6a</a>
+<span style="font-size:14px;font-weight:700;color:#000">문서함 — 도서관</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">검색이 맨 위. 폴더는 <strong style="color:#3E3E3E">건수와 최근 변경</strong>을 함께 — 어디가 살아있는지 보이게.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="padding:8px 18px 0">
+<div style="font-size:20px;font-weight:700;color:#000;letter-spacing:-.02em">문서함</div>
+<div style="display:inline-flex;align-items:center;gap:3px;margin-top:12px;padding:3px;border-radius:11px;background:#F3F3F3">
+<span style="display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 15px;border-radius:9px;background:#fff;font-size:13.5px;font-weight:700;color:#476CFF;box-shadow:0 1px 2px rgba(0,0,0,.07)">도서관<span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#476CFF;background:#DDE6FF;padding:1px 6px;border-radius:8px">248</span></span>
+<span style="display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 15px;border-radius:9px;font-size:13.5px;font-weight:600;color:#6E6E6E">부서문서함<span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#6E6E6E;background:#E3E3E3;padding:1px 6px;border-radius:8px">36</span></span>
+</div>
+<div style="display:flex;align-items:center;gap:9px;margin-top:12px;margin-bottom:12px;border:1px solid #E3E3E3;border-radius:11px;background:#F3F3F3;padding:11px 13px">
+<span style="flex-shrink:0;display:block;width:16px;height:16px;border:1.6px solid #9F9F9F;border-radius:50%;position:relative"><span style="position:absolute;right:-4px;bottom:-3px;display:block;width:6px;height:1.6px;background:#9F9F9F;transform:rotate(45deg)"></span></span>
+<span style="flex:1;min-width:0;font-size:14px;color:#9F9F9F">문서 검색</span>
+</div>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;border-top:1px solid #F3F3F3;overflow:hidden">
+
+<div style="padding:13px 18px 8px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase">최근 읽음</div>
+<div style="display:flex;gap:8px;padding:0 18px 14px;overflow:hidden">
+<div style="flex-shrink:0;width:168px;border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:11px 12px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 6px;border-radius:4px;display:inline-block">SPEC-150</div>
+<div style="margin-top:7px;font-size:13px;font-weight:600;color:#000;line-height:1.4">이슈 대응 워크플로우</div>
+<div style="margin-top:4px;font-size:11.5px;color:#CFCFCF">어제 읽음</div>
+</div>
+<div style="flex-shrink:0;width:168px;border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:11px 12px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 6px;border-radius:4px;display:inline-block">RUNBOOK</div>
+<div style="margin-top:7px;font-size:13px;font-weight:600;color:#000;line-height:1.4">결제 커넥션 풀 대응</div>
+<div style="margin-top:4px;font-size:11.5px;color:#CFCFCF">오늘 읽음</div>
+</div>
+</div>
+
+<div style="padding:5px 18px 8px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase">폴더</div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;border-top:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:block;width:22px;height:22px;border-radius:6px;background:#DDE6FF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:600;color:#000">spec</div>
+<div style="margin-top:2px;font-size:12px;color:#9F9F9F">62 문서 · 3일 전 변경</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;border-top:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:block;width:22px;height:22px;border-radius:6px;background:#DDE6FF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:600;color:#000">plan</div>
+<div style="margin-top:2px;font-size:12px;color:#9F9F9F">41 문서 · 오늘 변경</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;border-top:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:block;width:22px;height:22px;border-radius:6px;background:#DDE6FF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:600;color:#000">adr</div>
+<div style="margin-top:2px;font-size:12px;color:#9F9F9F">18 문서 · 2주 전 변경</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;border-top:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:block;width:22px;height:22px;border-radius:6px;background:#DDE6FF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:600;color:#000">runbook</div>
+<div style="margin-top:2px;font-size:12px;color:#9F9F9F">27 문서 · 오늘 변경</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;border-top:1px solid #F3F3F3;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:block;width:22px;height:22px;border-radius:6px;background:#DDE6FF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:600;color:#000">context</div>
+<div style="margin-top:2px;font-size:12px;color:#9F9F9F">100 문서 · 1주 전 변경</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+
+<div style="padding:16px 18px;text-align:center;font-size:12px;color:#CFCFCF">읽기 전용 — 편집은 웹에서</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #E3E3E3;background:#fff;padding-bottom:6px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">홈</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="position:relative;display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"><span style="position:absolute;top:-4px;right:-6px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#FF4E51;color:#fff;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;line-height:16px;text-align:center">3</span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">업무</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#476CFF"></span><span style="font-size:10.5px;font-weight:700;color:#476CFF">문서함</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">알림</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:flex;flex-direction:column;justify-content:center;gap:3.5px;width:22px;height:22px"><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">전체</span></div>
+</div>
+</div>
+</div>
+
+<div id="6b" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#6b" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">6b</a>
+<span style="font-size:14px;font-weight:700;color:#000">문서함 — 부서문서함</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">우리 부서 문서 + <strong style="color:#3E3E3E">공유받은 것</strong>. 문서마다 상태(초안·공개)가 붙어 정본 여부가 보이게.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="padding:8px 18px 0">
+<div style="font-size:20px;font-weight:700;color:#000;letter-spacing:-.02em">문서함</div>
+<div style="display:inline-flex;align-items:center;gap:3px;margin-top:12px;padding:3px;border-radius:11px;background:#F3F3F3">
+<span style="display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 15px;border-radius:9px;font-size:13.5px;font-weight:600;color:#6E6E6E">도서관<span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#6E6E6E;background:#E3E3E3;padding:1px 6px;border-radius:8px">248</span></span>
+<span style="display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 15px;border-radius:9px;background:#fff;font-size:13.5px;font-weight:700;color:#476CFF;box-shadow:0 1px 2px rgba(0,0,0,.07)">부서문서함<span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#476CFF;background:#DDE6FF;padding:1px 6px;border-radius:8px">36</span></span>
+</div>
+<div style="display:flex;align-items:center;gap:7px;margin-top:12px;margin-bottom:12px">
+<span style="display:inline-flex;align-items:center;height:27px;padding:0 12px;border-radius:14px;background:#476CFF;color:#fff;font-size:12.5px;font-weight:600">개발</span>
+<span style="display:inline-flex;align-items:center;height:27px;padding:0 12px;border-radius:14px;background:#F3F3F3;border:1px solid #E3E3E3;color:#3E3E3E;font-size:12.5px;font-weight:500">공유받음 4</span>
+</div>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;border-top:1px solid #F3F3F3;overflow:hidden">
+
+<div style="display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:block;width:22px;height:22px;border-radius:6px;background:#DDE6FF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:600;color:#000">회의록</div>
+<div style="margin-top:2px;font-size:12px;color:#9F9F9F">14 문서</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;border-bottom:1px solid #F3F3F3">
+<span style="flex-shrink:0;display:block;width:22px;height:22px;border-radius:6px;background:#DDE6FF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:600;color:#000">설계 노트</div>
+<div style="margin-top:2px;font-size:12px;color:#9F9F9F">9 문서</div>
+</div>
+<span style="flex-shrink:0;font-size:16px;color:#CFCFCF">›</span>
+</div>
+
+<div style="padding:14px 18px 8px;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#9F9F9F;text-transform:uppercase">문서</div>
+
+<div style="display:flex;flex-direction:column;gap:8px;padding:0 18px">
+<div style="border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<div style="display:flex;align-items:center;gap:7px;margin-bottom:6px">
+<span style="font-size:11px;font-weight:600;color:#15803D;background:#DCFCE7;padding:2px 8px;border-radius:10px">공개</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">md</span>
+<span style="margin-left:auto;font-size:11.5px;color:#CFCFCF">2일 전</span>
+</div>
+<div style="font-size:14.5px;font-weight:600;color:#000;line-height:1.4">커넥션 풀 튜닝 가이드</div>
+<div style="margin-top:3px;font-size:12.5px;color:#9F9F9F">박지훈 · 개발</div>
+</div>
+<div style="border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<div style="display:flex;align-items:center;gap:7px;margin-bottom:6px">
+<span style="font-size:11px;font-weight:600;color:#F59E0B;background:#FEF3C7;padding:2px 8px;border-radius:10px">초안</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">md</span>
+<span style="margin-left:auto;font-size:11.5px;color:#CFCFCF">오늘</span>
+</div>
+<div style="font-size:14.5px;font-weight:600;color:#000;line-height:1.4">멱등 키 규약 초안</div>
+<div style="margin-top:3px;font-size:12.5px;color:#9F9F9F">조상아 · 개발</div>
+</div>
+<div style="border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<div style="display:flex;align-items:center;gap:7px;margin-bottom:6px">
+<span style="font-size:11px;font-weight:600;color:#476CFF;background:#F0F4FF;padding:2px 8px;border-radius:10px">공유받음</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">md</span>
+<span style="margin-left:auto;font-size:11.5px;color:#CFCFCF">1주 전</span>
+</div>
+<div style="font-size:14.5px;font-weight:600;color:#000;line-height:1.4">인프라 릴리스 창구 운영안</div>
+<div style="margin-top:3px;font-size:12.5px;color:#9F9F9F">천수정 · 인프라</div>
+</div>
+</div>
+
+<div style="padding:18px;text-align:center;font-size:12px;color:#CFCFCF">읽기 전용 — 편집·공유는 웹에서</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #E3E3E3;background:#fff;padding-bottom:6px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">홈</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="position:relative;display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"><span style="position:absolute;top:-4px;right:-6px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#FF4E51;color:#fff;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;line-height:16px;text-align:center">3</span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">업무</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#476CFF"></span><span style="font-size:10.5px;font-weight:700;color:#476CFF">문서함</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:block;width:22px;height:22px;border-radius:7px;background:#D6D6D6"></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">알림</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px"><span style="display:flex;flex-direction:column;justify-content:center;gap:3.5px;width:22px;height:22px"><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span><span style="display:block;height:2px;border-radius:2px;background:#9F9F9F"></span></span><span style="font-size:10.5px;font-weight:500;color:#9F9F9F">전체</span></div>
+</div>
+</div>
+</div>
+
+<div id="6c" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#6c" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#fff;background:#476CFF;padding:3px 8px;border-radius:5px">6c</a>
+<span style="font-size:14px;font-weight:700;color:#000">md 뷰어 — 이 탭의 본체</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">frontmatter 헤더 + prose. 본문 <strong style="color:#3E3E3E">16px</strong>, 행간 1.75 — 웹 15px보다 한 단계 올렸습니다.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0">
+<div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#9F9F9F;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">spec/spec-150-incident.md</div>
+</div>
+<span style="flex-shrink:0;display:flex;flex-direction:column;justify-content:center;gap:3px;width:18px;height:18px"><span style="display:block;height:2px;width:14px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:10px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:12px;border-radius:2px;background:#476CFF"></span></span>
+</div>
+
+<div style="flex:1;min-height:0;background:#fff;padding:16px 18px 0;overflow:hidden">
+
+<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap">
+<span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:600;letter-spacing:.02em;color:#476CFF;background:#DDE6FF;padding:3px 8px;border-radius:4px">SPEC-150</span>
+<span style="display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:500;background:#fff;border:1px solid #D6D6D6;color:#6E6E6E">spec</span>
+<span style="display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:11px;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:500;background:#DDE6FF;color:#476CFF"><span style="width:6px;height:6px;border-radius:50%;background:#476CFF"></span>active</span>
+</div>
+
+<h1 style="margin:13px 0 12px;font-size:26px;font-weight:600;letter-spacing:-.02em;color:#000;line-height:1.3;text-wrap:balance">이슈 대응 워크플로우</h1>
+
+<div style="display:grid;grid-template-columns:64px 1fr;row-gap:7px;column-gap:12px;font-size:13.5px;padding:12px 14px;background:#F3F3F3;border:1px solid #E3E3E3;border-radius:8px">
+<div style="font-size:11px;font-weight:600;color:#9F9F9F;text-transform:uppercase;letter-spacing:.06em;align-self:center">owner</div>
+<div style="display:flex;align-items:center;gap:6px;align-self:center"><span style="display:block;width:16px;height:16px;border-radius:50%;background:#476CFF;flex-shrink:0"></span><span style="font-size:13px;color:#000">전창원</span></div>
+<div style="font-size:11px;font-weight:600;color:#9F9F9F;text-transform:uppercase;letter-spacing:.06em;align-self:center">updated</div>
+<div style="font-size:13px;color:#000;align-self:center">2026-07-28</div>
+</div>
+
+<h2 style="position:relative;margin:26px 0 12px;padding-left:14px;font-size:19px;font-weight:600;letter-spacing:-.01em;color:#000">
+<span style="position:absolute;left:0;top:5px;bottom:5px;width:3px;border-radius:2px;background:#476CFF"></span>
+상태 전이 계약
+</h2>
+<p style="margin:0 0 14px;font-size:16px;line-height:1.75;color:#000;text-wrap:pretty">워크플로우 런은 <span style="font-family:'JetBrains Mono',monospace;font-size:13.5px;padding:2px 6px;background:#F3F3F3;border:1px solid #E3E3E3;border-radius:4px;color:#476CFF;font-weight:500">awaiting_declare</span> 로 시작해 결재 게이트를 통과할 때마다 다음 상태로 넘어간다.</p>
+
+<ol style="margin:0 0 16px;padding-left:4px;list-style:none;counter-reset:mdol">
+<li style="position:relative;padding-left:34px;margin:11px 0;font-size:16px;line-height:1.75;color:#000">
+<span style="position:absolute;left:0;top:4px;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 6px;border-radius:4px;line-height:1.4;min-width:24px;text-align:center">01</span>
+대응 시작 승인 — 사람이 AI 조사 결과를 검증한다
+</li>
+<li style="position:relative;padding-left:34px;margin:11px 0;font-size:16px;line-height:1.75;color:#000">
+<span style="position:absolute;left:0;top:4px;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 6px;border-radius:4px;line-height:1.4;min-width:24px;text-align:center">02</span>
+회고 문서 확정 — 예방 Task 가 배정된다
+</li>
+</ol>
+
+<blockquote style="margin:16px 0 0;padding:12px 15px;border-left:2px solid #476CFF;background:#DDE6FF;color:#3E3E3E;border-radius:0 6px 6px 0;font-size:14.5px;line-height:1.65">
+필수 Task 가 전부 완료되면 완료 게이트가 발화해 피드백 단계로 자동 진입한다.
+</blockquote>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px;border-top:1px solid #E3E3E3;background:#fff;padding:12px 18px 15px">
+<span style="display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:#476CFF"><span style="display:flex;flex-direction:column;justify-content:center;gap:2.5px;width:15px;height:15px"><span style="display:block;height:2px;width:12px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:8px;border-radius:2px;background:#476CFF"></span><span style="display:block;height:2px;width:10px;border-radius:2px;background:#476CFF"></span></span>목차 7</span>
+<span style="margin-left:auto;font-size:13px;font-weight:600;color:#3E3E3E">공유</span>
+<span style="font-size:13px;font-weight:600;color:#3E3E3E">원문</span>
+</div>
+</div>
+
+<div style="max-width:390px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">웹 prose 규칙을 그대로</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">h2 왼쪽 3px 브랜드 바, 번호 목록의 <code style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#476CFF">01</code> mono 배지, 인라인 코드 칩, 브랜드 인용문 — <code style="font-family:'JetBrains Mono',monospace;font-size:11.5px">globals.css</code> <code style="font-family:'JetBrains Mono',monospace;font-size:11.5px">.md-a</code>에 이미 정의된 것들입니다. Flutter에서는 markdown 위젯의 styleSheet로 1:1 매핑됩니다.</p>
+</div>
+</div>
+
+<div id="6d" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#6d" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">6d</a>
+<span style="font-size:14px;font-weight:700;color:#000">목차 — 사이드바 대신 시트</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">웹은 우측 고정 ToC지만 모바일엔 폭이 없습니다. 헤더 아이콘 → 바텀시트, <strong style="color:#3E3E3E">현재 섹션 강조</strong>.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3;opacity:.35">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#9F9F9F">spec/spec-150-incident.md</div></div>
+</div>
+
+<div style="flex:1;min-height:0;position:relative;background:#fff;overflow:hidden">
+<div style="padding:16px 18px;display:flex;flex-direction:column;gap:12px;opacity:.28">
+<div style="font-size:26px;font-weight:600;color:#000">이슈 대응 워크플로우</div>
+<div style="height:74px;background:#F3F3F3;border:1px solid #E3E3E3;border-radius:8px"></div>
+<div style="height:120px;background:#FBFBFB;border-radius:8px"></div>
+</div>
+<div style="position:absolute;inset:0;background:rgba(0,0,0,.42)"></div>
+
+<div style="position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:8px 18px 20px;box-shadow:0 -6px 24px rgba(0,0,0,.16)">
+<div style="width:38px;height:4px;border-radius:2px;background:#E3E3E3;margin:0 auto 15px"></div>
+<div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#9F9F9F;text-transform:uppercase">목차</div>
+
+<div style="display:flex;flex-direction:column;gap:2px;margin-top:12px">
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;border-radius:8px;background:#DDE6FF">
+<span style="flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#476CFF;min-width:16px">01</span>
+<span style="flex:1;min-width:0;font-size:14.5px;font-weight:600;color:#476CFF;line-height:1.4">상태 전이 계약</span>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;padding-left:37px;border-radius:8px">
+<span style="flex:1;min-width:0;font-size:13.5px;color:#6E6E6E;line-height:1.4">결재 게이트 3종</span>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;border-radius:8px">
+<span style="flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#9F9F9F;min-width:16px">02</span>
+<span style="flex:1;min-width:0;font-size:14.5px;color:#3E3E3E;line-height:1.4">Task 라이프사이클</span>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;border-radius:8px">
+<span style="flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#9F9F9F;min-width:16px">03</span>
+<span style="flex:1;min-width:0;font-size:14.5px;color:#3E3E3E;line-height:1.4">회고 문서 구조</span>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;border-radius:8px">
+<span style="flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#9F9F9F;min-width:16px">04</span>
+<span style="flex:1;min-width:0;font-size:14.5px;color:#3E3E3E;line-height:1.4">피드백 라운드</span>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;border-radius:8px">
+<span style="flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#9F9F9F;min-width:16px">05</span>
+<span style="flex:1;min-width:0;font-size:14.5px;color:#3E3E3E;line-height:1.4">알림 · 인박스 카드</span>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;border-radius:8px">
+<span style="flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#9F9F9F;min-width:16px">06</span>
+<span style="flex:1;min-width:0;font-size:14.5px;color:#3E3E3E;line-height:1.4">권한 · 대리 결재</span>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px;padding:11px 11px;border-radius:8px">
+<span style="flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#9F9F9F;min-width:16px">07</span>
+<span style="flex:1;min-width:0;font-size:14.5px;color:#3E3E3E;line-height:1.4">미해결 질문</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="max-width:390px;background:#FEF3C7;border-radius:10px;padding:14px 16px">
+<div style="font-size:12.5px;font-weight:700;color:#000">코드블록·표·mermaid는?</div>
+<p style="margin:7px 0 0;font-size:12.5px;line-height:1.7;color:#3E3E3E;text-wrap:pretty">md 문서에 표와 mermaid 다이어그램이 꽤 있습니다. 모바일 폭에선 <strong>가로 스크롤 박스</strong>로 감싸는 게 현실적입니다 — 필요하면 그 처리도 따로 그려드릴게요.</p>
+</div>
+</div>
+</div>
+
+<p style="margin:26px 0 0;max-width:1060px;font-size:12.5px;line-height:1.7;color:#6E6E6E">다음에 해볼 것 — "표·코드블록·mermaid 처리" · "검색 결과 화면" · "빈 상태·로딩·오프라인" · "Flutter 핸드오프 문서"</p>
+
+</section>
+</x-dc>
+</body>
+</html>

@@ -1,0 +1,47 @@
+# Mediness Mobile context manifest
+#
+# 프로젝트 진입점, 정본 위치와 저장소 경계의 기계 판독 지도다.
+# 역할의 행동 규칙이나 작업 흐름을 복제하지 않고 각 정본을 가리킨다.
+
+version: 2
+last_updated: 2026-08-03
+
+project:
+  name: Mediness Mobile
+  repository: mediness-mobile
+  platform: Flutter
+  targets: [android, ios]
+
+entrypoints:
+  agents: AGENTS.md
+  claude: CLAUDE.md
+  context: context/index.md
+  documents: docs/README.md
+  document_pipeline: rules/document-pipeline.md
+  task_pipeline: rules/task-pipeline.md
+  task_catalog: rules/task-catalog.yaml
+
+sources_of_truth:
+  context: context/
+  specifications: docs/spec/
+  architecture: docs/architecture/
+  design: docs/design/
+  work: docs/work/
+  templates: templates/
+  role_guides: .agents/
+  task_pipeline: rules/task-pipeline.md
+  task_catalog: rules/task-catalog.yaml
+  backend_reference: references/mediness-app
+
+repository_boundaries:
+  mutable_repository: .
+  read_only_repositories:
+    - references/mediness-app
+  boundary_guide: context/repo-map.md
+
+agents:
+  codex:
+    entry: AGENTS.md
+  claude:
+    entry: CLAUDE.md
+  role_guide_directory: .agents/

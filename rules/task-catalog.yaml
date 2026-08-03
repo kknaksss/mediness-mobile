@@ -1,0 +1,114 @@
+version: 1
+last_updated: 2026-08-03
+
+task_types:
+  read_only:
+    description: 저장소나 자료를 변경하지 않고 조사, 설명, 상태 확인만 수행한다.
+    pipeline: read_only
+    worker:
+      role: admin
+      guide: .agents/admin.md
+    reviewer:
+      role: none
+      guide: null
+    result_record:
+      kind: session_only
+      targets:
+        - current_session
+
+  document:
+    description: SPEC, ARCHITECTURE, DESIGN, WORK, MAP, 규칙 또는 템플릿을 작성·수정한다.
+    pipeline: document
+    worker:
+      role: documenter
+      guide: .agents/documenter.md
+    reviewer:
+      role: reviewer
+      guide: .agents/reviewer.md
+    result_record:
+      kind: repository_document
+      targets:
+        - docs/spec/*.md
+        - docs/spec_map.md
+        - docs/architecture/*.md
+        - docs/architecture_map.md
+        - docs/design/*.md
+        - docs/design_map.md
+        - docs/work/*.md
+        - docs/work_map.md
+        - rules/*.md
+        - rules/*.yaml
+        - templates/*.md
+
+  backend_contract:
+    description: 읽기 전용 백엔드 참고 자료에서 API, 권한, 상태 전이와 오류 계약을 조사해 문서화한다.
+    pipeline: document
+    worker:
+      role: backend
+      guide: .agents/backend.md
+    reviewer:
+      role: reviewer
+      guide: .agents/reviewer.md
+    result_record:
+      kind: repository_document
+      targets:
+        - docs/spec/*.md
+        - docs/spec_map.md
+        - docs/architecture/*.md
+        - docs/architecture_map.md
+
+  code:
+    description: 승인된 WORK에 따라 Flutter 코드, 플랫폼 설정 또는 테스트를 변경한다.
+    pipeline: code
+    worker:
+      role: flutter
+      guide: .agents/flutter.md
+    reviewer:
+      role: reviewer
+      guide: .agents/reviewer.md
+    result_record:
+      kind: code_and_work_evidence
+      targets:
+        - .fvmrc
+        - .metadata
+        - .gitignore
+        - pubspec.yaml
+        - pubspec.lock
+        - analysis_options.yaml
+        - lib/**
+        - assets/**
+        - android/**
+        - ios/**
+        - test/**
+        - integration_test/**
+        - docs/work/work-NNN-*.md
+        - docs/work_map.md
+        - context/current-state.md
+
+  review_only:
+    description: 기존 변경을 수정하지 않고 계약, 코드, 테스트 또는 문서 정합성을 독립 검토한다.
+    pipeline: review_only
+    worker:
+      role: reviewer
+      guide: .agents/reviewer.md
+    reviewer:
+      role: none
+      guide: null
+    result_record:
+      kind: session_only
+      targets:
+        - current_session
+
+  mixed:
+    description: 둘 이상의 유형이 결합된 요청이며 Admin이 각자 Reviewer를 갖는 유형별 하위 작업으로 분해한다.
+    pipeline: mixed
+    worker:
+      role: admin
+      guide: .agents/admin.md
+    reviewer:
+      role: per_subtask
+      guide: null
+    result_record:
+      kind: delegated
+      targets:
+        - each_subtask.result_record

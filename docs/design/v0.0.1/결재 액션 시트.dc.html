@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><meta name="design_doc_mode" content="canvas"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style>body{margin:0;background:#F0EEE9;font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:#476CFF;text-decoration:none}a:hover{color:#3554CC}</style></helmet>
+
+<section id="t3" style="padding:44px 48px 40px">
+
+<div style="max-width:1060px;margin-bottom:32px">
+<div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.14em;color:#476CFF">
+<span style="display:block;width:18px;height:2px;border-radius:2px;background:#476CFF"></span>TURN 3 · 결재 액션
+</div>
+<h1 style="margin:14px 0 0;font-size:34px;font-weight:700;letter-spacing:-.03em;color:#000">2b의 세 버튼이 실제로 하는 일</h1>
+<p style="margin:14px 0 0;font-size:14.5px;line-height:1.75;color:#3E3E3E;text-wrap:pretty">세 액션은 성질이 전혀 다릅니다. <strong>승인</strong>은 되돌릴 수 없고 태스크를 만들며, <strong>거절</strong>도 되돌릴 수 없고 워크플로우를 끝내고, <strong>피드백</strong>은 결재를 끝내지 않고 AI에게 다시 시킵니다. 그래서 시트도 무게가 다르게 설계했습니다 — 되돌릴 수 없는 둘은 사유를 요구하고, 피드백은 가볍게 던지고 빠집니다.</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:38px;align-items:flex-start">
+
+<div id="3a" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#3a" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">3a</a>
+<span style="font-size:14px;font-weight:700;color:#000">거절 — 사유 시트</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">자주 쓰는 사유는 칩으로, 그 외는 직접 입력. 사유는 <strong style="color:#3E3E3E">활동 기록에 공유</strong>되니 선택이 아니라 사실상 필수로 다룹니다.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3;opacity:.35">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0"><div style="font-size:14.5px;font-weight:700;color:#000">이슈 대응 시작 승인</div></div>
+<span style="font-size:11.5px;font-weight:600;color:#FF4E51;background:#FFEFEF;padding:4px 9px;border-radius:11px">심각</span>
+</div>
+
+<div style="flex:1;min-height:0;position:relative;background:#FBFBFB;overflow:hidden">
+<div style="padding:15px 18px;display:flex;flex-direction:column;gap:13px;opacity:.3">
+<div style="font-size:16.5px;font-weight:700;color:#000;line-height:1.4">결제 승인 API 커넥션 풀 고갈</div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#FF4E51;background:#fff;border:1px solid #FFE1E1;border-radius:8px;padding:9px 11px">sqlalchemy.exc.TimeoutError</div>
+<div style="border:1px solid #DDE6FF;border-radius:11px;background:#F0F4FF;padding:13px 14px;height:110px"></div>
+</div>
+<div style="position:absolute;inset:0;background:rgba(0,0,0,.42)"></div>
+
+<div style="position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:8px 18px 18px;box-shadow:0 -6px 24px rgba(0,0,0,.16)">
+<div style="width:38px;height:4px;border-radius:2px;background:#E3E3E3;margin:0 auto 14px"></div>
+<div style="display:flex;align-items:center;gap:9px">
+<span style="display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#FFEFEF;color:#FF4E51;font-size:14px;font-weight:700">✕</span>
+<div style="font-size:16px;font-weight:700;color:#000">대응 거절</div>
+</div>
+<p style="margin:9px 0 0;font-size:13px;line-height:1.6;color:#6E6E6E">이 이슈에 대한 대응 워크플로우가 종료됩니다. 되돌릴 수 없습니다.</p>
+
+<div style="margin-top:15px;font-size:11px;font-weight:600;letter-spacing:.04em;color:#9F9F9F;text-transform:uppercase">사유 선택</div>
+<div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:9px">
+<span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:18px;background:#FFEFEF;border:1px solid #FF4E51;color:#FF4E51;font-size:13.5px;font-weight:600">이미 조치됨</span>
+<span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:18px;background:#fff;border:1px solid #E3E3E3;color:#3E3E3E;font-size:13.5px">오탐 · 이슈 아님</span>
+<span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:18px;background:#fff;border:1px solid #E3E3E3;color:#3E3E3E;font-size:13.5px">우선순위 낮음</span>
+<span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:18px;background:#fff;border:1px solid #E3E3E3;color:#3E3E3E;font-size:13.5px">직접 입력…</span>
+</div>
+
+<div style="margin-top:13px;border:1px solid #E3E3E3;border-radius:11px;background:#FBFBFB;padding:11px 13px">
+<div style="font-size:13.5px;line-height:1.55;color:#000">어제 핫픽스로 풀 상한을 이미 올려 배포함 — 동일 대응 중복</div>
+<div style="margin-top:7px;text-align:right;font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFCFCF">36 / 200</div>
+</div>
+
+<div style="display:flex;gap:8px;margin-top:15px">
+<span style="flex-shrink:0;display:grid;place-items:center;height:48px;padding:0 20px;border-radius:12px;background:#fff;border:1px solid #D6D6D6;color:#3E3E3E;font-size:14.5px;font-weight:600">취소</span>
+<span style="flex:1;display:grid;place-items:center;height:48px;border-radius:12px;background:#FF4E51;color:#fff;font-size:15px;font-weight:700">거절 확정</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="3b" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#3b" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">3b</a>
+<span style="font-size:14px;font-weight:700;color:#000">피드백 — AI에게 재조사 지시</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">사람이 문서를 고치는 게 아니라 <strong style="color:#3E3E3E">뭐가 틀렸는지 지적</strong>하고 AI가 다시 씁니다. 그래서 폼이 아니라 <strong style="color:#3E3E3E">한 줄 대화</strong>에 가깝게.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3;opacity:.35">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0"><div style="font-size:14.5px;font-weight:700;color:#000">이슈 대응 시작 승인</div></div>
+</div>
+
+<div style="flex:1;min-height:0;position:relative;background:#FBFBFB;overflow:hidden">
+<div style="padding:15px 18px;display:flex;flex-direction:column;gap:13px;opacity:.3">
+<div style="font-size:16.5px;font-weight:700;color:#000;line-height:1.4">결제 승인 API 커넥션 풀 고갈</div>
+<div style="border:1px solid #DDE6FF;border-radius:11px;background:#F0F4FF;padding:13px 14px;height:150px"></div>
+</div>
+<div style="position:absolute;inset:0;background:rgba(0,0,0,.42)"></div>
+
+<div style="position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:8px 18px 18px;box-shadow:0 -6px 24px rgba(0,0,0,.16)">
+<div style="width:38px;height:4px;border-radius:2px;background:#E3E3E3;margin:0 auto 14px"></div>
+<div style="display:flex;align-items:center;gap:9px">
+<span style="display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#F0F4FF;color:#476CFF;font-size:13px;font-weight:700">✎</span>
+<div style="font-size:16px;font-weight:700;color:#000">AI에게 재조사 요청</div>
+</div>
+<p style="margin:9px 0 0;font-size:13px;line-height:1.6;color:#6E6E6E">지적한 내용을 반영해 조사 결과를 다시 씁니다. 결재는 그대로 대기 상태로 남습니다.</p>
+
+<div style="margin-top:15px;font-size:11px;font-weight:600;letter-spacing:.04em;color:#9F9F9F;text-transform:uppercase">자주 쓰는 지적</div>
+<div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:9px">
+<span style="display:inline-flex;align-items:center;height:34px;padding:0 13px;border-radius:17px;background:#fff;border:1px solid #E3E3E3;color:#3E3E3E;font-size:13px">원인 추정이 틀림</span>
+<span style="display:inline-flex;align-items:center;height:34px;padding:0 13px;border-radius:17px;background:#fff;border:1px solid #E3E3E3;color:#3E3E3E;font-size:13px">영향 범위가 좁음</span>
+<span style="display:inline-flex;align-items:center;height:34px;padding:0 13px;border-radius:17px;background:#fff;border:1px solid #E3E3E3;color:#3E3E3E;font-size:13px">심각도 과대</span>
+</div>
+
+<div style="display:flex;align-items:flex-end;gap:8px;margin-top:13px">
+<div style="flex:1;min-width:0;border:1px solid #476CFF;border-radius:13px;background:#fff;padding:11px 13px">
+<div style="font-size:13.5px;line-height:1.55;color:#000">프로모션 트래픽 얘기는 빼줘 — 이 시간대엔 프로모션 없었고, 배치 잡이 커넥션을 잡고 있었을 가능성을 봐줘</div>
+</div>
+<span style="flex-shrink:0;display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:#476CFF;color:#fff;font-size:17px;line-height:1">↑</span>
+</div>
+<div style="margin-top:9px;font-size:11.5px;line-height:1.55;color:#9F9F9F">보내면 카드가 <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#476CFF">v3</span>로 갱신되고, 재조사 동안 승인 버튼이 잠깁니다.</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="3c" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#3c" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">3c</a>
+<span style="font-size:14px;font-weight:700;color:#000">재조사 중 — 잠긴 상태</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">비동기라 몇 분 걸립니다. <strong style="color:#3E3E3E">내가 뭘 지적했는지</strong>를 그대로 보여줘서 기다리는 시간이 불안하지 않게.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:43</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:700;color:#000">이슈 대응 시작 승인</div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9F9F9F">plan v2 → v3 생성 중</div>
+</div>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;padding:15px 18px;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+
+<div style="display:flex;align-items:center;gap:11px;border:1px solid #DDE6FF;border-radius:12px;background:#F0F4FF;padding:14px 15px">
+<span style="flex-shrink:0;display:block;width:20px;height:20px;border-radius:50%;border:2.5px solid #DDE6FF;border-top-color:#476CFF"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:700;color:#3554CC">AI가 다시 조사하고 있어요</div>
+<div style="margin-top:2px;font-size:12.5px;color:#476CFF">보통 1~3분 · 완료되면 알림이 옵니다</div>
+</div>
+</div>
+
+<div style="border:1px solid #E3E3E3;border-radius:12px;background:#fff;padding:13px 14px">
+<div style="font-size:11px;font-weight:600;letter-spacing:.04em;color:#9F9F9F;text-transform:uppercase">내가 보낸 지적 · 9:42</div>
+<div style="margin-top:7px;font-size:13.5px;line-height:1.6;color:#000">프로모션 트래픽 얘기는 빼줘 — 이 시간대엔 프로모션 없었고, 배치 잡이 커넥션을 잡고 있었을 가능성을 봐줘</div>
+</div>
+
+<div style="border:1px solid #E3E3E3;border-radius:12px;background:#fff;padding:13px 14px;opacity:.5">
+<div style="display:flex;align-items:center;gap:7px">
+<span style="display:block;width:3px;height:12px;border-radius:2px;background:#CFCFCF"></span>
+<span style="font-size:12.5px;font-weight:700;color:#6E6E6E">이전 조사 결과</span>
+<span style="margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#9F9F9F">v2</span>
+</div>
+<div style="margin-top:8px;font-size:13px;line-height:1.55;color:#6E6E6E">커넥션 반납 누락 + 프로모션 트래픽 3배 — 결제 승인 전면 실패</div>
+</div>
+
+<div>
+<div style="font-size:11px;font-weight:600;letter-spacing:.04em;color:#9F9F9F;text-transform:uppercase">활동 기록</div>
+<div style="display:flex;flex-direction:column;gap:10px;margin-top:10px;padding-left:12px;border-left:1px solid #E3E3E3">
+<div style="position:relative"><span style="position:absolute;left:-16.5px;top:5px;width:7px;height:7px;border-radius:50%;background:#476CFF;border:2px solid #FBFBFB"></span><div style="font-size:13px;font-weight:500;color:#476CFF">피드백을 남겼어요 (9:42)</div></div>
+<div style="position:relative"><span style="position:absolute;left:-16.5px;top:5px;width:7px;height:7px;border-radius:50%;background:#D6D6D6;border:2px solid #FBFBFB"></span><div style="font-size:13px;color:#6E6E6E">AI 조사가 완료됐어요 → plan v2 (9:14)</div></div>
+<div style="position:relative"><span style="position:absolute;left:-16.5px;top:5px;width:7px;height:7px;border-radius:50%;background:#D6D6D6;border:2px solid #FBFBFB"></span><div style="font-size:13px;color:#6E6E6E">요청이 접수됐어요 (9:12)</div></div>
+</div>
+</div>
+</div>
+
+<div style="border-top:1px solid #E3E3E3;background:#fff;padding:11px 18px 14px">
+<div style="display:flex;gap:8px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#F3F3F3;border:1px solid #E3E3E3;color:#CFCFCF;font-size:19px;line-height:1">✎</span>
+<span style="flex-shrink:0;display:grid;place-items:center;height:48px;padding:0 17px;border-radius:12px;background:#F3F3F3;border:1px solid #E3E3E3;color:#CFCFCF;font-size:14.5px;font-weight:600">거절</span>
+<span style="flex:1;display:grid;place-items:center;height:48px;border-radius:12px;background:#F3F3F3;border:1px solid #E3E3E3;color:#9F9F9F;font-size:15px;font-weight:600">재조사 중…</span>
+</div>
+<div style="margin-top:8px;text-align:center;font-size:11.5px;color:#9F9F9F">조사가 끝나면 다시 결재할 수 있습니다</div>
+</div>
+</div>
+</div>
+
+<div id="3d" style="display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:baseline;gap:9px">
+<a href="#3d" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#3E3E3E;background:#E3E3E3;padding:3px 8px;border-radius:5px">3d</a>
+<span style="font-size:14px;font-weight:700;color:#000">승인 직후 — 무엇이 만들어졌나</span>
+</div>
+<p style="margin:0;max-width:390px;font-size:13px;line-height:1.65;color:#6E6E6E">승인의 결과가 <strong style="color:#3E3E3E">태스크 배정</strong>이라는 걸 그 자리에서 보여줍니다. 토스트만 띄우고 목록으로 튕기면 내가 뭘 일으켰는지 알 수 없습니다.</p>
+
+<div style="width:390px;height:800px;display:flex;flex-direction:column;border:1px solid #D6D6D6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:9px 20px 5px;font-size:12.5px;font-weight:600;color:#000"><span>9:41</span><span style="display:block;width:16px;height:9px;border:1.2px solid #000;border-radius:2px;opacity:.75"></span></div>
+
+<div style="display:flex;align-items:center;gap:12px;padding:9px 18px 11px;border-bottom:1px solid #F3F3F3">
+<span style="font-size:19px;color:#3E3E3E;line-height:1">←</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14.5px;font-weight:700;color:#000">이슈 대응 시작 승인</div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9F9F9F">plan v2</div>
+</div>
+<span style="display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;color:#476CFF;background:#F0F4FF;padding:4px 9px;border-radius:11px"><span style="width:5px;height:5px;border-radius:50%;background:#476CFF"></span>실행 중</span>
+</div>
+
+<div style="flex:1;min-height:0;background:#FBFBFB;padding:15px 18px;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+
+<div style="display:flex;align-items:center;gap:11px;border:1px solid #DCFCE7;border-radius:12px;background:#F0FDF4;padding:14px 15px">
+<span style="flex-shrink:0;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#22C55E;color:#fff;font-size:14px;font-weight:700">✓</span>
+<div style="flex:1;min-width:0">
+<div style="font-size:14px;font-weight:700;color:#15803D">대응을 시작했습니다</div>
+<div style="margin-top:2px;font-size:12.5px;color:#15803D;opacity:.85">태스크 3건이 자동 배정됐어요</div>
+</div>
+</div>
+
+<div>
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:9px">
+<span style="display:block;width:3px;height:13px;border-radius:2px;background:#476CFF"></span>
+<span style="font-size:14px;font-weight:700;color:#000">배정된 태스크</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#476CFF;background:#DDE6FF;padding:2px 7px;border-radius:9px">R1</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;align-items:center;gap:11px;border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<span style="display:block;width:3px;align-self:stretch;border-radius:2px;background:#FEF3C7"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:13.5px;font-weight:600;color:#000;line-height:1.4">커넥션 풀 상한 조정 배포</div>
+<div style="margin-top:3px;display:flex;align-items:center;gap:6px">
+<span style="display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#476CFF;color:#fff;font-size:9.5px;font-weight:700">박</span>
+<span style="font-size:12px;color:#9F9F9F">박지훈 · 나</span>
+</div>
+</div>
+<span style="flex-shrink:0;font-size:11px;font-weight:600;color:#F59E0B;background:#FEF3C7;padding:3px 8px;border-radius:10px">수락 대기</span>
+</div>
+<div style="display:flex;align-items:center;gap:11px;border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<span style="display:block;width:3px;align-self:stretch;border-radius:2px;background:#FEF3C7"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:13.5px;font-weight:600;color:#000;line-height:1.4">트랜잭션 스코프 리팩터링</div>
+<div style="margin-top:3px;display:flex;align-items:center;gap:6px">
+<span style="display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#9F9F9F;color:#fff;font-size:9.5px;font-weight:700">조</span>
+<span style="font-size:12px;color:#9F9F9F">조상아 · 결제</span>
+</div>
+</div>
+<span style="flex-shrink:0;font-size:11px;font-weight:600;color:#F59E0B;background:#FEF3C7;padding:3px 8px;border-radius:10px">수락 대기</span>
+</div>
+<div style="display:flex;align-items:center;gap:11px;border:1px solid #E3E3E3;border-radius:11px;background:#fff;padding:12px 13px">
+<span style="display:block;width:3px;align-self:stretch;border-radius:2px;background:#FEF3C7"></span>
+<div style="flex:1;min-width:0">
+<div style="font-size:13.5px;font-weight:600;color:#000;line-height:1.4">모니터링 알람 임계값 추가</div>
+<div style="margin-top:3px;display:flex;align-items:center;gap:6px">
+<span style="display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#9F9F9F;color:#fff;font-size:9.5px;font-weight:700">천</span>
+<span style="font-size:12px;color:#9F9F9F">천수정 · 인프라</span>
+</div>
+</div>
+<span style="flex-shrink:0;font-size:11px;font-weight:600;color:#F59E0B;background:#FEF3C7;padding:3px 8px;border-radius:10px">수락 대기</span>
+</div>
+</div>
+</div>
+
+<div style="border:1px dashed #D6D6D6;border-radius:11px;background:#fff;padding:12px 14px">
+<div style="font-size:12.5px;line-height:1.65;color:#6E6E6E;text-wrap:pretty">필수 태스크가 전부 완료되면 <strong style="color:#3E3E3E">회고 문서 확정 카드</strong>가 인박스에 자동으로 올라옵니다.</div>
+</div>
+</div>
+
+<div style="border-top:1px solid #E3E3E3;background:#fff;padding:11px 18px 14px">
+<div style="display:flex;gap:8px">
+<span style="flex-shrink:0;display:grid;place-items:center;height:48px;padding:0 17px;border-radius:12px;background:#fff;border:1px solid #D6D6D6;color:#3E3E3E;font-size:14.5px;font-weight:600">인박스로</span>
+<span style="flex:1;display:grid;place-items:center;height:48px;border-radius:12px;background:#476CFF;color:#fff;font-size:15px;font-weight:700">내 태스크 보기</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="margin-top:34px;max-width:1060px;background:#fff;border:1px solid #E3E3E3;border-radius:12px;padding:22px 26px">
+<div style="font-size:15px;font-weight:700;color:#000;margin-bottom:14px">시트 설계 원칙 3가지</div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+<div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#476CFF">01</div>
+<div style="margin-top:6px;font-size:13.5px;font-weight:700;color:#000">무게가 다르면 색도 다르게</div>
+<p style="margin:6px 0 0;font-size:12.5px;line-height:1.7;color:#6E6E6E">거절은 레드 확정 버튼, 피드백은 브랜드 전송 버튼. 되돌릴 수 없는 것만 레드를 씁니다.</p>
+</div>
+<div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#476CFF">02</div>
+<div style="margin-top:6px;font-size:13.5px;font-weight:700;color:#000">칩 먼저, 타이핑은 나중</div>
+<p style="margin:6px 0 0;font-size:12.5px;line-height:1.7;color:#6E6E6E">모바일에서 사유를 요구하면 그냥 안 씁니다. 도메인 사유를 칩으로 미리 깔아 한 번 탭으로 끝나게.</p>
+</div>
+<div>
+<div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#476CFF">03</div>
+<div style="margin-top:6px;font-size:13.5px;font-weight:700;color:#000">비동기는 결과를 약속</div>
+<p style="margin:6px 0 0;font-size:12.5px;line-height:1.7;color:#6E6E6E">피드백·승인 모두 서버가 뒤에서 오래 돕니다. 화면을 잠그고 "언제 어떻게 알려줄지"를 문장으로 못 박습니다.</p>
+</div>
+</div>
+</div>
+
+<p style="margin:24px 0 0;max-width:1060px;font-size:12.5px;line-height:1.7;color:#6E6E6E">다음에 해볼 것 — "홈 화면을 <a href="#3d" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;background:#DDE6FF;padding:1px 6px;border-radius:4px">3d</a> 톤으로 제대로" · "＋ 워크플로우 생성 플로우" · "회고 확정 카드(게이트 ②) 화면"</p>
+
+</section>
+</x-dc>
+</body>
+</html>
