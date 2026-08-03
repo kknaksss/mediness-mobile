@@ -1,0 +1,4 @@
+[submodule "references/mediness-app"]
+	path = references/mediness-app
+	url = https://github.com/MediSolveAIDev/mediness-app.git
+	branch = dev
