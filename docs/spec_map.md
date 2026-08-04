@@ -19,13 +19,14 @@ tags:
 |---|---:|
 | draft | 0 |
 | review | 0 |
-| approved | 1 |
+| approved | 2 |
 | blocked | 0 |
 | superseded | 0 |
-| 전체 | 1 |
+| 전체 | 2 |
 
 ## 목록
 
 | ID | 제목 | 상태 |
 |---|---|---|
 | [[docs/spec/spec-001-cross-platform-app-foundation|SPEC-001]] | Android/iOS 공용 앱 기반 | approved |
+| [[docs/spec/spec-002-app-shell-navigation|SPEC-002]] | 앱 셸과 내비게이션 | approved |
